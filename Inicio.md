@@ -1,1 +1,7 @@
+[[Equipo y roles]]
 [[Actas de reuniones]]
+[[Actas de reuniones]]
+[[Requisitos y casos de usos]]
+[[Planificación]]
+[[Decisiones]]
+[[Autoevaluación y experiencia]]
