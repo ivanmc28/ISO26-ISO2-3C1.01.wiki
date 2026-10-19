@@ -1,6 +1,5 @@
 ## [[Equipo y roles]]  
-## [[Actas de reuniones]]   
-## [[Actas de reuniones]]  
+## [[Actas de reuniones]]    
 ## [[Requisitos y casos de uso]]  
 ## [[Planificación]]   
 ## [[Decisiones]]  
