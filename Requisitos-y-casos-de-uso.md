@@ -24,5 +24,7 @@
 | RF20 | Integración con otros sistemas hospitalarios    | Administrador del sistema |
 | RF21 | Generar estadísticas globales y reportes de uso    | Administrador del sistema |
 
+## Casos de uso  
+Los requisitos funcionales que hemos obtenido del enunciado se van a mapear en un solo caso de uso (1:1)
 
 
