@@ -5,8 +5,8 @@ En esta página vamos a detallar los distintos roles que van a asumir los distin
 | Nombre | Rol |
 |---|---|
 | [Iván Mozos Cabañas] | Coordinador del Equipo |
-| [Álvaro García Alonso] | [] |
-| [Carlos González Navarro] | [] |
-| [Miguel ángel Molina Soto] | [] |
-| [Nombre y Apellidos] | [] |
-| [Nombre y Apellidos] | []  |
+| [Álvaro García Alonso] | [Ingeniero de Casos de Uso] |
+| [Carlos González Navarro] | [Analista de Sistemas] |
+| [Miguel ángel Molina Soto] | [Arquitecto] |
+| [Nombre y Apellidos] | [Ingeniero de Pruebas] |
+| [Nombre y Apellidos] | [Diseñador de Interfaces]  |
