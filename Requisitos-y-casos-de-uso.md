@@ -42,7 +42,25 @@
 | RF38 | Integración con RIS/PACS    | Administrador del sistema |
 | RF39 | Generar estadísticas globales y reportes de uso    | Administrador del sistema |
 
-## 
+## Requisitos no funcionales
+| ID | Descripción               |
+|------|---------------------------|
+| R1| El sistema deberá utilizar una arquitectura cliente-servidor     |
+| R2| El sistema deberá permitir desarrollar aplicaciones clientes para distintos sistemas operativos de escritorio     |
+| R3| El sistema deberá permitir desarrollar aplicaciones clientes para Android, iOS y ipadOS     |
+| R4| El sistema deberá garantizar el acceso a través de una web     |
+| R5| El sistema deberá incluir visores de imágenes compatibles con DICOM     |
+| R6| El sistema deberá controlar el acceso a funcionalidades y datos mediante roles y permisos     |
+
+## Actores
+Se han identificado 4 actores que interactúan con el sistema
+* Usuarios Pacientes
+* Usuarios Médicos
+* Personal Administrativo / Admisión
+* Admninistradores del sistema
+
+
+
 ## Casos de uso  
 Los requisitos funcionales que hemos obtenido del enunciado se van a mapear en un solo caso de uso (1:1)
 
