@@ -6,7 +6,7 @@
 | RF02 | Confirmar la asistencia a sus citas programadas     | Paciente|
 | RF03 | Solicitar un cambio de cita    | Paciente|
 | RF04 | Solicitar la cancelación de una cita    | Paciente|
-| RF05 | Enviar notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes       | Paciente|
+| RF05 | Enviar notificaciones y recordatorios de citas       | Paciente|
 | RF06 | Notificar la preparación previa para su prueba       | Paciente|
 | RF07 | Notificar cuando los informes estén disponibles       | Paciente|
 | RF08 | Consulta del historial de pruebas realizadas | Paciente |
