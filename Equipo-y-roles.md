@@ -4,7 +4,9 @@ En esta página vamos a detallar los distintos roles que van a asumir los distin
 
 | Nombre | Rol |
 |---|---|
-| [Nombre y Apellidos] | Coordinador del Equipo |
-| [Nombre y Apellidos] | [Rol o responsabilidad, ej: Analista / Testing] |
-| [Nombre y Apellidos] | [Rol o responsabilidad, ej: Diseñador de Interfaces] |
-| [Nombre y Apellidos] | [Rol o responsabilidad, ej: Especialista CI/CD] |
+| [Iván Mozos Cabañas] | Coordinador del Equipo |
+| [Álvaro García Alonso] | [] |
+| [Carlos González Navarro] | [] |
+| [Miguel ángel Molina Soto] | [] |
+| [Nombre y Apellidos] | [] |
+| [Nombre y Apellidos] | []  |
