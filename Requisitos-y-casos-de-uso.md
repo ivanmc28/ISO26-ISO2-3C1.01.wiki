@@ -61,7 +61,7 @@ Se han identificado 4 actores que interactúan con el sistema
 
 
 
-## Casos de uso  
+## Diagramas de casos de uso  
 Los requisitos funcionales que hemos obtenido del enunciado se van a mapear en un solo caso de uso (1:1)
 
 
