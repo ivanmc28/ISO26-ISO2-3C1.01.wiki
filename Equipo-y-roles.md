@@ -2,7 +2,7 @@ En esta página vamos a detallar los distintos roles que van a asumir los distin
 
 
 
-| Nombre | Rol |
+| Nombre👤 | Rol🎯 |
 |---|---|
 | Iván Mozos Cabañas | Coordinador del Equipo |
 | Álvaro García Alonso | Ingeniero de Casos de Uso |
