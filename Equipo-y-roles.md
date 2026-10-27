@@ -8,5 +8,5 @@ En esta página vamos a detallar los distintos roles que van a asumir los distin
 | Álvaro García Alonso | Ingeniero de Casos de Uso |
 | Carlos González Navarro | Analista de Sistemas |
 | Miguel ángel Molina Soto | Arquitecto |
-| Nombre y Apellidos | Ingeniero de Pruebas |
-| Nombre y Apellidos | Diseñador de Interfaces  |
+| Rodrigo Nieto de la Mata| Ingeniero de Pruebas |
+| Javier Sánchez-Bermejo Raez | Diseñador de Interfaces  |
