@@ -5,7 +5,7 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 3.  [[Requisitos y casos de uso]]  
 4.  [[Planificación]]   
 5.  [[Decisiones]]  
-## [[Autoevaluación y experiencia]]  
+6. [[Autoevaluación y experiencia]]  
 
 ## 🔧 Tecnologías Utilizadas en el Proyecto
 
