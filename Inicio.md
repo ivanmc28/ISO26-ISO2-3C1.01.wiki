@@ -15,6 +15,7 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 | Visual Studio Code            |         |
 | Java            |         |
 | Visual Paradigm           |   18.0       |
+| Git                       |              |
 
 
 ## 🔗 Enlaces a los documentos
