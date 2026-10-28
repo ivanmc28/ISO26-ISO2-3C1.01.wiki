@@ -5,3 +5,13 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 ## [[Planificación]]   
 ## [[Decisiones]]  
 ## [[Autoevaluación y experiencia]]  
+
+##🔧 Tecnologías Utilizadas en el Proyecto
+
+| Herramienta | Versión |
+|-------------|---------|
+| Microsoft Word            |         |
+| Microsoft Excel            |         |
+| Visual Studio Code            |         |
+| Java            |         |
+| Visual Paradigm           |   18.0       |
