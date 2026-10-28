@@ -1,1 +1,1 @@
-aa
+En esta página cada miembro del equipo debe redactar, de forma individual, una evaluación y autocrítica sobre su experiencia en el desarrollo de este sistema.
