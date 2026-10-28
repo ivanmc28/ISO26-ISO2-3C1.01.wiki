@@ -1,5 +1,5 @@
 Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica (SESCAM). En esta wiki encontrarás toda la información documental teórica acerca de el trabajo realizado por el equipo y sus características.
-##Indice de páginas
+## Indice de páginas
 1. [[Equipo y roles]]  
 2. [[Actas de reuniones]]    
 3.  [[Requisitos y casos de uso]]  
