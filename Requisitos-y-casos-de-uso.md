@@ -1,4 +1,4 @@
-## Requisitos  
+## Requisitos📋
 
 | RF   | Descripción               | Actor         |
 |------|---------------------------|---------------|
@@ -44,7 +44,7 @@
 | RF40 | Integración con RIS/PACS    | Administrador del sistema |
 | RF41 | Generar estadísticas globales y reportes de uso    | Administrador del sistema |
 
-## Requisitos no funcionales
+## Requisitos no funcionales📋
 | ID | Descripción               |
 |------|---------------------------|
 | R1| El sistema deberá utilizar una arquitectura cliente-servidor     |
@@ -63,7 +63,7 @@ Se han identificado 4 actores que interactúan con el sistema
 
 
 
-## Diagramas de casos de uso  
+## Diagramas de casos de uso🧩 
 Los requisitos funcionales que hemos obtenido del enunciado se van a mapear en un solo caso de uso (1:1). Debido a que la aplicación utiliza una arquitectura cliente-servidor, hemos creado dos diagramas de casos de uso.
 * Diagrama de casos de uso del cliente: representa las funcionalidades con las que interactúan los actores pacientes, médicos, personal administrativo y administradores del sistema.
 * Diagrama de casos de uso del servidor: representa los servicios y procesos que permiten proporcionar las funcionalidades del sistema.
