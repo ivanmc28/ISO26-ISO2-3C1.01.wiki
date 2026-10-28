@@ -54,7 +54,7 @@
 | R5| El sistema deberá incluir visores de imágenes compatibles con DICOM     |
 | R6| El sistema deberá controlar el acceso a funcionalidades y datos mediante roles y permisos     |
 
-## Actores
+## Actores👤
 Se han identificado 4 actores que interactúan con el sistema
 * Usuarios Pacientes
 * Usuarios Médicos
