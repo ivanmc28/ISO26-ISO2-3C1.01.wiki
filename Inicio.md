@@ -6,7 +6,7 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 ## [[Decisiones]]  
 ## [[Autoevaluación y experiencia]]  
 
-##🔧 Tecnologías Utilizadas en el Proyecto
+## 🔧 Tecnologías Utilizadas en el Proyecto
 
 | Herramienta | Versión |
 |-------------|---------|
