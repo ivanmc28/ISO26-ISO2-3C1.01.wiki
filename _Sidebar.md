@@ -4,4 +4,5 @@
 ## [[Requisitos y casos de uso]]  
 ## [[Planificación]]  
 ## [[Decisiones]]  
-## [[Autoevaluación y experiencia]]  
+## [[Autoevaluación y experiencia]]
+##[[Plan de gestión de configuración]]  
