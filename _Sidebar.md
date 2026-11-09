@@ -5,4 +5,4 @@
 ## [[Planificación]]  
 ## [[Decisiones]]  
 ## [[Autoevaluación y experiencia]]
-##[[Plan de gestión de configuración]]  
+## [[Plan de gestion de configuracion]]
