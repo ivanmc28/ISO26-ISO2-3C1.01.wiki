@@ -7,12 +7,13 @@ Consideraciones generales:
 (Hemos cogido varios datos de los ejemplos y ejercicios que vienen reflejados en las diapositivas y apuntes como las horas base de trabajo, sueldos medios de trabajadores, así como formas de calcular ciertos parámetros…)
 Somos 6 personas y hemos decidido que la capacidad diaria de cada uno sea 8 horas, por ende, la capacidad total diaria es: 48 horas (6x8h).
 Los salarios de cada integrante es:
-Coordinador / Jefe de Proyecto: 35 €/h
-Ingeniero de Casos de Uso: 30 €/h
-Analista de Sistemas: 28 €/h
-Arquitecto: 24 €/h
-Ingeniero de Pruebas: 20 €/h  
-Diseñador de Interfaces: 19 €/h
+
+- Coordinador / Jefe de Proyecto: 35 €/h
+- Ingeniero de Casos de Uso: 30 €/h
+- Analista de Sistemas: 28 €/h
+- Arquitecto: 24 €/h
+- Ingeniero de Pruebas: 20 €/h  
+- Diseñador de Interfaces: 19 €/h
 
 Para realizar los calculos correspondientes hemos considerado hacer una media de los salarios del equipo: 26 euros/hora.
 El coste se calcula como las horas del proyecto multiplicadas por el salario media
