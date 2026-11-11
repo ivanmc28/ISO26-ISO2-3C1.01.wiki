@@ -3,7 +3,7 @@ En esta página de la wiki vamos a aportar la correspondiente documentación de 
 
 ## **Planificación del Proyecto y Fases PUD**
 
-Consideraciones generales:
+**Consideraciones generales**:
 (Hemos cogido varios datos de los ejemplos y ejercicios que vienen reflejados en las diapositivas y apuntes como las horas base de trabajo, sueldos medios de trabajadores, así como formas de calcular ciertos parámetros…)
 Somos 6 personas y hemos decidido que la capacidad diaria de cada uno sea 8 horas, por ende, la capacidad total diaria es: 48 horas (6x8h).
 Los salarios de cada integrante es:
