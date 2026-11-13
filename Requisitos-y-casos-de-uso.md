@@ -64,8 +64,14 @@ Se han identificado 4 actores que interactúan con el sistema
 
 
 ## Diagramas de casos de uso🧩 
-Los requisitos funcionales que hemos obtenido del enunciado se van a mapear en un solo caso de uso (1:1). Debido a que la aplicación utiliza una arquitectura cliente-servidor, hemos creado dos diagramas de casos de uso.
+Siguiendo las recomendaciones del enunciado hemos decidido asignar un caso de uso a cada requisito funcional del apartado anterior. Además, al crear el diagrama de casos de uso del cliente hemos definido algunas relaciones de extensión y herencia entre casos de uso.
+•	Relación de extensión entre el CU01 (consultar citas programadas) y los CU02, CU03 y CU04. Durante la consulta de citas programada el paciente puede seleccionar una cita y, de forma opcional, elegir entre confirmar asistencia, solicitar cambio o cancelación.
+•	Relación de extensión entre el CU17 y el CU18 ya que, durante el registro de la realización de una prueba, el médico puede añadir una incidencia. 
+•	Relación de herencia entre el CU11 y CU12 porque prescribir una prueba de seguimiento es una forma de solicitar una prueba diagnóstica.
+Hemos creado los diagramas de casos de uso en Visual Paradigm. En cada uno, el rectángulo delimita el sistema (cliente o servidor). Los casos de uso se incluyen dentro del rectángulo y los actores que interactúan con el sistema fuera.
+
 * Diagrama de casos de uso del cliente: representa las funcionalidades con las que interactúan los actores pacientes, médicos, personal administrativo y administradores del sistema.
+![alt](url)
 * Diagrama de casos de uso del servidor: representa los servicios y procesos que permiten proporcionar las funcionalidades del sistema.
 
 
