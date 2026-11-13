@@ -1,62 +1,61 @@
-> **Estado: BORRADOR.** Pendiente de aprobar en acta por el grupo. Las propuestas dependen de D-004 y D-005 (PR #11), aún sin confirmar.
-
 # Plan de gestión de configuración
 
-## 1. Objetivo y alcance
-Este plan define cómo se controlan los cambios del Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica: qué elementos se versionan, cómo se ramifica, cómo se nombran commits y versiones, y cómo se revisa e integra el trabajo.
+El presente plan define cómo se controlan los cambios del Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica: qué elementos se versionan, cómo se ramifica el desarrollo, cómo se identifican las versiones y cómo se revisa e integra el trabajo. Se estructura en cuatro apartados: gestión de cambios, gestión de versiones, construcción del sistema y gestión de entregas.
 
-## 2. Herramientas
-| Herramienta | Uso |
-|---|---|
-| Git + GitHub (`ivanmc28/ISO26-ISO2-3C1.01`) | Control de versiones del código y de `DECISIONS.md` |
-| GitHub Wiki (repositorio `.wiki`) | Documentación: actas, planificación, requisitos |
-| GitHub Issues | Un issue por caso de uso, con la plantilla `caso-de-uso.md` |
-| GitHub Actions (`maven.yml`) | `mvn -B verify` con Java 21 en cada push y PR a `main` y `develop` |
-| Maven | Construcción multimódulo bajo el `pom` padre `radiodiagnostico` |
+## 2.1 Gestión de cambios
 
-## 3. Elementos de configuración
-- **Código:** módulos Maven y sus `pom.xml`.
-- **Decisiones:** `DECISIONS.md` (D-001 en adelante).
-- **Plantillas y CI:** `.github/ISSUE_TEMPLATE/`, `.github/workflows/`.
-- **Documentación:** páginas de la wiki (actas, planificación, requisitos y casos de uso, este plan).
+### 2.1.1 Registro de cambios mediante issues
+Los cambios se registran en GitHub Issues, con un issue por caso de uso (D-004). Cada issue se titula `CUxx – Nombre (módulo vX.Y.Z)`, utiliza la plantilla `caso-de-uso.md` (ubicada en `.github/ISSUE_TEMPLATE/`) e incluye las disciplinas RADIT como lista de tareas. Los issues se agrupan por iteración.
 
-## 4. Estrategia de ramas
+### 2.1.2 Estrategia de ramas
 | Rama | Función | Reglas |
 |---|---|---|
 | `main` | Versiones entregables | Solo recibe merges desde `develop` al cerrar una entrega |
 | `develop` | Integración | Nunca se trabaja directamente en ella; todo entra por PR |
-| `feature/<CUxx>-<nombre>` | Desarrollo de un caso de uso o componente | Sale de `develop`, vuelve a `develop` por PR |
+| `feature/<CUxx>-<nombre>` | Desarrollo de un caso de uso o componente | Sale de `develop` y vuelve a `develop` por PR |
 | `fix/<descripcion>` | Corrección de errores o conflictos | Igual que `feature` |
 | `docs/<descripcion>` | Cambios solo de documentación (p. ej. `docs/decisiones-d004-d005`) | Igual que `feature` |
 
-Se borra la rama una vez fusionada.
+Cada rama se borra una vez fusionada.
 
-## 5. Convención de commits
-Formato: `tipo: descripción en minúsculas, en español, en imperativo`.
-
-Tipos usados: `feat`, `fix`, `docs`, `ci`, `test`, `refactor`, `merge`.
-
-Ejemplos del repositorio: `docs: añadir D-004 y D-005`, `ci: workflow de Maven`, `fix: mover plantilla de issues a su ruta`.
-Si el commit pertenece a un issue, se referencia con `(#nº)`.
-
-## 6. Pull requests y revisión
-1. Título con el mismo formato que los commits; base `develop`.
-2. Descripción breve de qué cambia y por qué; enlace al issue o decisión si existe.
-3. Al menos un revisor distinto del autor (propuesta: otro miembro del equipo).
+### 2.1.3 Pull requests y revisión
+1. El título describe brevemente el cambio y la base de la PR es `develop`.
+2. La descripción indica qué cambia y por qué, con enlace al issue o a la decisión si existe.
+3. Debe revisarla al menos un miembro distinto del autor (propuesta: otro miembro del equipo).
 4. El check de Maven debe estar en verde.
-5. Los cambios que modifican decisiones de grupo no se fusionan hasta tener visto bueno en acta.
-6. Merge por parte del autor tras la aprobación; después se actualiza `develop` en local (`git checkout develop`, `git pull`).
+5. Los cambios que modifican decisiones de grupo no se fusionan hasta contar con el visto bueno en acta.
+6. El autor realiza el merge tras la aprobación y, a continuación, actualiza `develop` en local (`git checkout develop`, `git pull`).
 
-## 7. Versionado (SemVer)
-Versión `MAJOR.MINOR.PATCH`:
+### 2.1.4 Aspectos pendientes
+- Decidir si se exige la aprobación de un revisor como regla de protección de rama en GitHub.
+
+## 2.2 Gestión de versiones
+
+### 2.2.1 Elementos de configuración
+El control de versiones se realiza con Git y GitHub (`ivanmc28/ISO26-ISO2-3C1.01`). Los elementos sometidos a control de configuración son:
+- **Código:** módulos Maven y sus `pom.xml`.
+- **Decisiones:** `DECISIONS.md` (D-001 en adelante), versionado en el repositorio.
+- **Plantillas y CI:** `.github/ISSUE_TEMPLATE/` y `.github/workflows/`.
+- **Documentación:** páginas de la wiki del proyecto (repositorio `.wiki`): actas, planificación, requisitos y casos de uso, y este plan.
+
+### 2.2.2 Versionado semántico (SemVer)
+Las versiones siguen el esquema `MAJOR.MINOR.PATCH`:
 - **MAJOR:** cambios incompatibles en la interfaz de un módulo.
 - **MINOR:** funcionalidad nueva compatible (normalmente, un caso de uso nuevo).
 - **PATCH:** correcciones.
 
-Versión actual del padre: `0.1.0-SNAPSHOT`. Cada módulo lleva su propia versión (D-002) y, al cambiar la del padre, se actualiza `<parent>` en los hijos.
+La versión actual del `pom` padre es `0.1.0-SNAPSHOT`. Cada módulo lleva su propia versión (D-002) y, cuando cambia la del padre, se actualiza `<parent>` en los hijos. La versión inicial de cada módulo figura en la tabla del apartado 2.3.2.
 
-## 8. Estructura de módulos (propuesta según D-005)
-Cada iteración de desarrollo genera un módulo Maven bajo `radiodiagnostico`. Nombre propuesto: `it<NN>-<tema>`. Los casos de uso de cada iteración salen de la planificación:
+### 2.2.3 Aspectos pendientes
+- Fijar las versiones definitivas de los módulos.
+
+## 2.3 Construcción del sistema
+
+### 2.3.1 Herramienta de construcción
+La construcción se realiza con Maven como proyecto multimódulo bajo el `pom` padre `radiodiagnostico`.
+
+### 2.3.2 Estructura de módulos (propuesta según D-005)
+Cada iteración de desarrollo genera un módulo Maven bajo `radiodiagnostico`, con el nombre propuesto `it<NN>-<tema>`. Los casos de uso de cada iteración proceden de la planificación:
 
 | Iteración | Casos de uso | Módulo propuesto | Versión inicial |
 |---|---|---|---|
@@ -74,17 +73,16 @@ Cada iteración de desarrollo genera un módulo Maven bajo `radiodiagnostico`. N
 | 12 | CU30, CU31, CU32 | `it12-...` | 0.1.0 |
 | 13 | CU19, CU41 | `it13-...` | 0.1.0 |
 
-**Pendiente:** acordar el nombre temático de cada módulo y cómo se relacionan con `servidor` y `cliente` (D-002).
+### 2.3.3 Integración continua
+La construcción se automatiza con GitHub Actions (`maven.yml`), que ejecuta `mvn -B verify` con Java 21 en cada push y en cada PR a `main` y `develop`.
 
-## 9. Issues
-Un issue por caso de uso (D-004), con título `CUxx – Nombre (módulo vX.Y.Z)`, la plantilla `caso-de-uso.md` y las disciplinas RADIT como lista de tareas. Se agrupan por iteración.
+### 2.3.4 Aspectos pendientes
+- Acordar el nombre temático de cada módulo y su relación con `servidor` y `cliente` (D-002).
+- Confirmar D-004 y D-005 en acta.
 
-## 10. Línea base y entregas
+## 2.4 Gestión de entregas
+
+### 2.4.1 Línea base y entregas
 - Cada iteración cerrada deja `develop` en estado verde (`mvn verify`).
 - La entrega se etiqueta en `main` con un tag `vX.Y.Z`.
-- Fecha final de entrega de la práctica: 15/12.
-
-## 11. Puntos abiertos
-- Confirmar D-004 y D-005 en acta.
-- Fijar nombres de módulos y versiones definitivas.
-- Decidir si se exige aprobación de revisor como regla de protección de rama en GitHub.
+- La fecha final de entrega de la práctica es el 15/12.
