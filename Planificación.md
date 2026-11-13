@@ -22,7 +22,7 @@ Mientras que los días estimados los hemos calculado así: Días = horas / (6 * 
 Los costes de It.0 (1.000 €) e It.14 (2.000 €) son fijos por restricción del enunciado del proyecto.
 Cálculo de días: Horas totales divididas entre 48.
 
-| Iteración | Fase | Casos de Uso | RADIT | Horas | Coste | Días (Esfuerzo) | Inicio | Fin |
+| Iteración | Fase | Casos de Uso | RADIP | Horas | Coste | Días (Esfuerzo) | Inicio | Fin |
 |---|---|---|---|---|---|---|---|---|
 | 0 | Inicio | Visión, casos de uso y plan | No aplica | 40 | 1.000 € (Fijo) | 0,83 | 31/10/2026 | 31/10/2026 |
 | 1 | Elaboración | CU37, CU38, CU39, CU40 | R:10, A:15, D:15, I:14, P:12 | 66 | 1.716 € | 1,38 | 01/11/2026 | 01/11/2026 |
