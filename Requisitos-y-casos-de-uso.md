@@ -55,7 +55,7 @@
 | R6| El sistema deberá controlar el acceso a funcionalidades y datos mediante roles y permisos     |
 
 ## Actores👤
-Se han identificado 4 actores que interactúan con el sistema
+Se han identificado 4 actores que interactúan con el sistema. Además el enunciado indica que el médico puede utilizar las funcionalidades del paciente que les apliquen, esto lo hemos representado en el diagrama como una generalización.
 * Usuarios Pacientes
 * Usuarios Médicos
 * Personal Administrativo / Admisión
