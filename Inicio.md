@@ -24,5 +24,5 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 
 | 📄Documento | 🔗Enlace |
 |-------------|---------|
-| Trabajo teórico 1           | [Enlace al documento](test)        |
+| Trabajo teórico 1           | [Enlace al documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/Documents/[ISOFT2-26-27-ET.01-3C1.01.docx](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/Documents/ISOFT2-26-27-ET.01-3C1.01.docx?d=we89cd049419a4187824e4313b1a612dc&csf=1&web=1&e=WLR6pr)?d=we89cd049419a4187824e4313b1a612dc&csf=1&web=1&e=WLR6pr)        |
 
