@@ -63,12 +63,15 @@ Se han identificado 4 actores que interactúan con el sistema. Además el enunci
 
 
 
-## Diagramas de casos de uso🧩 
-Siguiendo las recomendaciones del enunciado hemos decidido asignar un caso de uso a cada requisito funcional del apartado anterior. Además, al crear el diagrama de casos de uso del cliente hemos definido algunas relaciones de extensión y herencia entre casos de uso.
-•	Relación de extensión entre el CU01 (consultar citas programadas) y los CU02, CU03 y CU04. Durante la consulta de citas programada el paciente puede seleccionar una cita y, de forma opcional, elegir entre confirmar asistencia, solicitar cambio o cancelación.
-•	Relación de extensión entre el CU17 y el CU18 ya que, durante el registro de la realización de una prueba, el médico puede añadir una incidencia. 
-•	Relación de herencia entre el CU11 y CU12 porque prescribir una prueba de seguimiento es una forma de solicitar una prueba diagnóstica.
-Hemos creado los diagramas de casos de uso en Visual Paradigm. En cada uno, el rectángulo delimita el sistema (cliente o servidor). Los casos de uso se incluyen dentro del rectángulo y los actores que interactúan con el sistema fuera.
+## Diagramas de casos de uso 🧩
+
+Siguiendo las recomendaciones del enunciado, hemos decidido asignar un caso de uso a cada requisito funcional del apartado anterior. En el diagrama de casos de uso del cliente hemos definido las siguientes relaciones:
+
+- **Extensión entre CU01 y CU02, CU03 y CU04.** Al consultar sus citas programadas (CU01), el paciente puede seleccionar una cita y, de forma opcional, confirmar su asistencia (CU02), solicitar un cambio (CU03) o solicitar su cancelación (CU04).
+- **Extensión entre CU17 y CU18.** Al registrar la realización de una prueba (CU17), el médico puede añadir una incidencia (CU18).
+- **Generalización entre CU11 y CU12.** Prescribir una prueba de seguimiento (CU12) es una forma específica de solicitar una prueba diagnóstica (CU11).
+
+Hemos creado los diagramas de casos de uso en Visual Paradigm. En cada diagrama, el rectángulo delimita el sistema (cliente o servidor). Los casos de uso se sitúan dentro del rectángulo y los actores que interactúan con el sistema, fuera.
 
 * Diagrama de casos de uso del cliente: representa las funcionalidades con las que interactúan los actores pacientes, médicos, personal administrativo y administradores del sistema.
 ![alt](url)
