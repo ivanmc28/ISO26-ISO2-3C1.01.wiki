@@ -74,7 +74,8 @@ Siguiendo las recomendaciones del enunciado, hemos decidido asignar un caso de u
 Hemos creado los diagramas de casos de uso en Visual Paradigm. En cada diagrama, el rectángulo delimita el sistema (cliente o servidor). Los casos de uso se sitúan dentro del rectángulo y los actores que interactúan con el sistema, fuera.
 
 * Diagrama de casos de uso del cliente: representa las funcionalidades con las que interactúan los actores pacientes, médicos, personal administrativo y administradores del sistema.
-![alt](url)
+![alt](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/develop/docs/diagramas/Use%20Case%20Diagram1.jpg)
 * Diagrama de casos de uso del servidor: representa los servicios y procesos que permiten proporcionar las funcionalidades del sistema.
+![alt](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/develop/docs/diagramas/Use%20Case%20Diagram2.jpg)
 
 
