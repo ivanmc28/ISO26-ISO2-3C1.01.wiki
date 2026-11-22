@@ -41,3 +41,14 @@ Las versiones de Java, Git y Maven corresponden al entorno local comprobado. Las
 | 📄 Documento | 🔗 Enlace |
 |-------------|-----------|
 | Trabajo teórico 1 | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/Documents/ISOFT2-26-27-ET.01-3C1.01.docx?d=we89cd049419a4187824e4313b1a612dc&csf=1&web=1&e=WLR6pr) |
+
+
+## Parte Testing
+
+Repositorios del segundo trabajo teórico y de las prácticas de testing del grupo 3C1.01:
+
+| Problema | Repositorio |
+| --- | --- |
+| 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) |
+| 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) |
+| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) |
