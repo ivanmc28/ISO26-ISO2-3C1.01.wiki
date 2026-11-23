@@ -17,6 +17,8 @@
 | Edad ausente o no entera | No válida | Campo omitido, `abc`, `2,5` |
 
 ### Casos de prueba
+<img width="936" height="103" alt="Screenshot_4" src="https://github.com/user-attachments/assets/04420289-8b34-4899-95b2-6433a725b224" />
+<img width="985" height="117" alt="Screenshot_2" src="https://github.com/user-attachments/assets/9dbd4c4e-6a1f-4119-8be5-d528b0729b51" />
 
 **Datos base ficticios:** DNI `12345678Z`, nombre `José`, apellido `Gómez`,
 edad `32` y teléfono `600000000`. Cada caso empieza con el registro vacío,
