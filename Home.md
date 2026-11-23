@@ -47,8 +47,8 @@ Las versiones de Java, Git y Maven corresponden al entorno local comprobado. Las
 
 Repositorios del segundo trabajo teórico y de las prácticas de testing del grupo 3C1.01:
 
-| Problema | Repositorio |
-| --- | --- |
-| 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) |
-| 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) |
-| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) |
+| Problema | Repositorio | Documento |
+| --- | --- | --- |
+| 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) | [Enlace al documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3C967469-BA67-4D20-A035-AB0384C845A4%7D&file=Document%206.docx&action=editNew&mobileredirect=true&wdPreviousSession=4aa000ed-2284-4f09-9ee3-b90142e56cb0&wdPreviousSessionSrc=AppHomeWeb) |
+| 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) | [Enlace al documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BCF145405-BDB9-42EF-A0C7-B93BF4B4A0A7%7D&file=Document%206.docx&action=editNew&mobileredirect=true&wdPreviousSession=4aa000ed-2284-4f09-9ee3-b90142e56cb0&wdPreviousSessionSrc=AppHomeWeb) |
+| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) | [Enlace al documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B9BA0E61B-96BB-436D-AE3C-FC4B8BFED319%7D&file=ISO2-2026-Grupo3C1.01-Testing-P3.docx&action=default&mobileredirect=true&wdPreviousSession=4baac2a3-64da-41fe-b763-ba2fe55b4ae6&wdPreviousSessionSrc=AppHomeWeb) |
