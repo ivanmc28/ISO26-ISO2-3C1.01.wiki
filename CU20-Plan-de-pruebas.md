@@ -35,7 +35,7 @@ servicio Java. La interfaz web de este incremento permite realizar el alta.
 
 ### Resultados de pruebas y cobertura · 23/11/2026
 
-Ejecución de `mvn verify` sobre `feature/CU20-javafx`.
+Ejecución de mvn verify sobre feature/CU20-javafx.
 74 pruebas superadas, sin fallos ni errores.
 
 **Cliente — informe de JaCoCo**
