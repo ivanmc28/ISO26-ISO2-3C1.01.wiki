@@ -27,3 +27,17 @@
 | CP-CU34-05 | Asignación de un rol inexistente | Enviar la petición para asignar el rol `NO_EXISTE` al usuario `med01`. | El servidor devuelve HTTP 409, indica que el rol especificado no existe y el usuario permanece sin rol asignado. |
 
 **Alcance de la verificación:** La comprobación de permisos por acción (`puedeRealizarAccion`) y la consulta del rol asignado se verifican directamente en el servicio Java. La interfaz web de este incremento permite crear o modificar roles y asignarlos a los usuarios.
+
+
+## Evolución de resultados y cobertura
+
+| Fecha | PR / Commit | Módulo | Tests | Fallos | Errores | Cobertura Sentencias | Cobertura Ramas | Incidencias |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| 23/11/2026 | PR #64 (`develop`) | `servidor` | 48 | 0 | 0 | 83% | 68% | Ninguna |
+
+### Capturas de los informes 
+* **Informe Surefire:**
+  *<img width="1542" height="286" alt="image" src="https://github.com/user-attachments/assets/0f7ac0a7-fa2c-4bdf-805e-5ea766c61034" />*
+
+* **Informe JaCoCo:**
+  *<img width="1215" height="217" alt="image" src="https://github.com/user-attachments/assets/2b92c98a-d913-4261-8fa5-23344843d886" />*
