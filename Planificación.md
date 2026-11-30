@@ -45,6 +45,28 @@ Cálculo de días: Horas totales divididas entre 48.
 ## Implementación de la inteligencia artificial y su coste/rendimiento 🤖
 Al planificar el proyecto, usar agentes de IA cambia bastante cómo calculamos los tiempos. Como la herramienta nos genera el código, ahorramos muchas horas a la hora de programar y preparar las pruebas base. A cambio, el equipo humano se centra mucho más en el análisis y el diseño, dejando muy claros los diagramas para que el agente sepa exactamente qué tiene que hacer. Además, hemos dejado tiempo extra para revisar a fondo el código que nos devuelve y corrgir sus fallos, evitando confiarnos demasiado. En cuanto al dinero, los 12.984 € del presupuesto final cubren solo nuestras horas de trabajo (calculadas a una media de 26 €/hora para los 6 miembros del equipo), ya que la IA nos sale gratis usando la licencia de la UCLM en lugar de pagar por ella.
 
+## Nueva planificación
+
+
+Iteración | Fase | Caso de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release | Decisión de desviación
+-- | -- | -- | -- | -- | -- | -- | -- | --
+0 | Inicio | Visión, requisitos, estructura Maven y configuración | 19/10 | 31/10 | Cerrada a 09/11, según D-006 | POM padre 0.1.0-SNAPSHOT | — | D-006
+1 | Elaboración | Integraciones. CU37 SSO, CU38 HCE, CU39 admisión, CU40 RIS/PACS | 17/11 | 02/12 | — | integracion 0.1.0-SNAPSHOT | Pendiente | D-006 y nueva decisión pendiente
+2 | Elaboración | Administración. CU33 parámetros del sistema, CU34 roles y permisos | 23/11 | 03/12 | — | cliente y servidor 1.0.0-SNAPSHOT | Pendiente | D-012 para JavaFX del CU34
+3 | Elaboración | Auditoría. CU35 actividades del sistema, CU36 accesos a datos clínicos | 25/11 | 04/12 | — | Por confirmar al integrar | Pendiente | Paralelismo pendiente de registrar
+4 | Elaboración | Pacientes. CU20 alta, CU21 modificación, CU22 baja | 16/11 | 04/12 | — | cliente y servidor 1.0.0-SNAPSHOT | Pendiente | D-011 para JavaFX. Paralelismo pendiente
+5 | Construcción | Gestión de citas. CU23 asignar, CU24 reprogramar, CU25 cancelar, CU29 gestionar huecos | 03/12 | 09/12 | — | Pendiente | Pendiente | Revisar D-010 con el nuevo orden
+6 | Construcción | Citas del paciente. CU01 consultar, CU02 confirmar, CU03 solicitar cambio, CU04 solicitar cancelación | 04/12 | 10/12 | — | Pendiente | Pendiente | —
+7 | Construcción | Solicitudes médicas. CU11 solicitar pruebas, CU12 prescribir seguimientos, CU13 consultar su estado | 24/11 | 04/12 | — | it07 0.1.0-SNAPSHOT | Pendiente | Adelanto respecto a D-010 pendiente de justificar
+8 | Construcción | Agendas y lista de espera. CU14 consultar agendas, CU26 gestionar jornadas, CU27 gestionar lista de espera, CU28 gestionar prioridades | 17/11 | 03/12 | — | agendas 0.1.0-SNAPSHOT, en rama | Pendiente | Adelanto pendiente de registrar
+9 | Construcción | Notificaciones. CU05 citas y recordatorios, CU06 preparación previa, CU07 informe disponible | 04/12 | 11/12 | — | Pendiente | Pendiente | Traslado del CU09 pendiente de aprobar
+10 | Construcción | Realización e informes clínicos. CU17 registrar la prueba, CU18 registrar incidencias, CU15 crear informes, CU16 consultar informes e imágenes | 04/12 | 10/12 | — | Pendiente | Pendiente | —
+11 | Construcción | Seguimiento del paciente. CU08 historial, CU10 seguimientos y revisiones, CU09 incidencias y encuestas | 30/11 | 11/12 | — | Pendiente | Pendiente | Traslado del CU09 pendiente de aprobar
+12 | Construcción | Informes de gestión. CU30 ocupación, CU31 tiempos de espera, CU32 cancelaciones | 24/11 | 09/12 | — | it12 0.1.0-SNAPSHOT | Pendiente | Adelanto pendiente de registrar
+13 | Construcción | Estadísticas de uso. CU19 estadísticas del médico, CU41 estadísticas globales | 09/12 | 11/12 | — | Pendiente | Pendiente | —
+14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | Según los módulos incluidos | Pendiente | —
+
+
 
 
 
