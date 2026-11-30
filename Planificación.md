@@ -50,7 +50,7 @@ Al planificar el proyecto, usar agentes de IA cambia bastante cómo calculamos l
 It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release publicada | Decisión de desviación
 -- | -- | -- | -- | -- | -- | -- | -- | --
 0 | Inicio | Visión, requisitos, Maven y configuración | 19/10 | 31/10 | Cerrada al 09/11, según D-006 | POM padre 0.1.0 | — | D-006
-1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 02/12 | — | integracion 0.1.0 | v0.1.0 · CU37–CU40 | D-006, D-013
+1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 17/11 | 17/11 | integracion 0.1.0 | v0.1.0 · CU37–CU40 | D-006, D-013
 2 | Elaboración | Administración · CU33, CU34 | 23/11 | 03/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU34 | D-012 · JavaFX
 3 | Elaboración | Auditoría · CU35, CU36 | 25/11 | 04/12 | — | it03 0.1.0-SNAPSHOT en rama | — | D-013 · Paralelo con It. 4
 4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU20 | D-011 · JavaFX. D-013 · Adelanto de la release. D-014 · CU20 adelantado
