@@ -7,3 +7,4 @@
 ## [[Autoevaluación y experiencia]]
 ## [[Plan de gestion de configuracion]]
 ## [[Informe de pruebas]]
+## [[Gestión de la calidad]]
