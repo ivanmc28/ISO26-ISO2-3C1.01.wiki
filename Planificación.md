@@ -47,20 +47,20 @@ Al planificar el proyecto, usar agentes de IA cambia bastante cómo calculamos l
 
 ## Nueva planificación
 
-It. | Fase | Casos de uso | Inicio previsto | Fin previsto | Fin real | Avance anterior al inicio previsto | Versión del módulo | Release publicada | Decisión de desviación
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-0 | Inicio | Visión, requisitos, Maven y configuración | 19/10 | 31/10 | Cerrada al 09/11, según D-006 | — | POM padre 0.1.0 | — | D-006
-1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 02/12 | — | — | integracion 0.1.0 | v0.1.0 · CU37–CU40 | D-006, D-013
-2 | Elaboración | Administración · CU33, CU34 | 23/11 | 03/12 | — | — | cliente y servidor 1.1.0 | v0.1.0 · CU34 | D-012 · JavaFX
-3 | Elaboración | Auditoría · CU35, CU36 | 25/11 | 04/12 | — | — | it03 0.1.0-SNAPSHOT en rama | — | D-013 · Paralelo con It. 4
-4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | — | CU20 · 16/11 | cliente y servidor 1.1.0 | v0.1.0 · CU20 | D-011 · JavaFX. D-013 · Adelanto de la release
-5 | Construcción | Gestión de citas · CU23, CU24, CU25, CU29 | 05/12 | 09/12 | — | — | Por definir | — | Revisar D-010 porque CU11 ya está integrado
-6 | Construcción | Citas del paciente · CU01, CU02, CU03, CU04 | 05/12 | 10/12 | — | — | Por definir | — | Paralelo con It. 5, sujeto al contrato de citas
-7 | Construcción | Solicitudes médicas · CU11, CU12, CU13 | 05/12 | 07/12 | — | CU11 integrado el 24/11 | it07 0.1.0 | v0.1.0 · CU11 | D-013 · Trabajo adelantado
-8 | Construcción | Agendas y listas de espera · CU14, CU26, CU27, CU28 | 05/12 | 08/12 | — | CU14, CU26 y CU27 en rama desde el 17/11 | agendas 0.1.0-SNAPSHOT en rama | — | D-013 · Trabajo adelantado
-9 | Construcción | Notificaciones · CU05, CU06, CU07 | 07/12 | 11/12 | — | — | Por definir | — | Traslado de CU09 pendiente de aprobar
-10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | — | — | Por definir | — | —
-11 | Construcción | Seguimiento del paciente · CU08, CU10, CU09 | 07/12 | 11/12 | — | Primer avance de CU10 el 30/11 | it11 0.1.0-SNAPSHOT en rama | — | D-013 · Trabajo adelantado. Traslado de CU09 pendiente de aprobar
-12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | — | CU30 integrado el 24/11 | it12 0.1.0 | v0.1.0 · CU30 | D-013 · Trabajo adelantado
-13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | — | Por definir | — | —
-14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | — | Según los módulos incluidos | — | Entrega el 15/12
+It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release publicada | Decisión de desviación
+-- | -- | -- | -- | -- | -- | -- | -- | --
+0 | Inicio | Visión, requisitos, Maven y configuración | 19/10 | 31/10 | Cerrada al 09/11, según D-006 | POM padre 0.1.0 | — | D-006
+1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 02/12 | — | integracion 0.1.0 | v0.1.0 · CU37–CU40 | D-006, D-013
+2 | Elaboración | Administración · CU33, CU34 | 23/11 | 03/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU34 | D-012 · JavaFX
+3 | Elaboración | Auditoría · CU35, CU36 | 25/11 | 04/12 | — | it03 0.1.0-SNAPSHOT en rama | — | D-013 · Paralelo con It. 4
+4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU20 | D-011 · JavaFX. D-013 · Adelanto de la release. D-014 · CU20 adelantado
+5 | Construcción | Gestión de citas · CU23, CU24, CU25, CU29 | 05/12 | 09/12 | — | Por definir | — | Revisar D-010 porque CU11 ya está integrado
+6 | Construcción | Citas del paciente · CU01, CU02, CU03, CU04 | 05/12 | 10/12 | — | Por definir | — | Paralelo con It. 5, sujeto al contrato de citas
+7 | Construcción | Solicitudes médicas · CU11, CU12, CU13 | 05/12 | 07/12 | — | it07 0.1.0 | v0.1.0 · CU11 | D-014 · CU11 adelantado
+8 | Construcción | Agendas y listas de espera · CU14, CU26, CU27, CU28 | 05/12 | 08/12 | — | agendas 0.1.0-SNAPSHOT en rama | — | D-014 · CU14, CU26 y CU27 adelantados
+9 | Construcción | Notificaciones · CU05, CU06, CU07 | 07/12 | 11/12 | — | Por definir | — | Traslado de CU09 pendiente de aprobar
+10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | — | Por definir | — | —
+11 | Construcción | Seguimiento del paciente · CU08, CU10, CU09 | 07/12 | 11/12 | — | it11 0.1.0-SNAPSHOT en rama | — | D-014 · CU10 adelantado. Traslado de CU09 pendiente de aprobar
+12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | — | it12 0.1.0 | v0.1.0 · CU30 | D-014 · CU30 adelantado
+13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | Por definir | — | —
+14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | Según los módulos incluidos | — | Entrega el 15/12
