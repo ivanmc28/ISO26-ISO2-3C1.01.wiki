@@ -7,6 +7,8 @@ Bienvenidos a la Wiki del Sistema Integral de Gestión de Radiodiagnóstico e Im
 5.  [[Decisiones]]  
 6. [[Autoevaluación y experiencia]]  
 7. [[Plan de gestion de configuracion]]  
+8. [[Informe de pruebas]]
+9. [[Gestión de calidad]]
 
 ## 🔧 Tecnologías Utilizadas en el Proyecto
 
