@@ -1,0 +1,1 @@
+Se sigue la ISO 25010
