@@ -10,13 +10,15 @@ El proyecto consiste en desarrollar un Sistema Integral de Gestión de Radiodiag
 
 ## Índice de páginas
 
-1. [[Equipo y roles]]
-2. [[Actas de reuniones]]
-3. [[Requisitos y casos de uso]]
-4. [[Planificación]]
-5. [[Decisiones]]
-6. [[Autoevaluación y experiencia]]
-7. [[Plan de gestion de configuracion]]
+1. [[Equipo y roles]]  
+2. [[Actas de reuniones]]    
+3.  [[Requisitos y casos de uso]]  
+4.  [[Planificación]]   
+5.  [[Decisiones]]  
+6. [[Autoevaluación y experiencia]]  
+7. [[Plan de gestion de configuracion]]  
+8. [[Informe de pruebas]]
+9. [[Gestión de calidad]]
 
 ## 🔧 Tecnologías utilizadas en el proyecto
 
