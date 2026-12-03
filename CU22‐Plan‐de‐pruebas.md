@@ -67,4 +67,6 @@ Cada prueba JUnit Jupiter conservará el ID de la tabla. Para los rechazos del s
 
 Tras implementar cada bloque se ejecutará `mvn verify` desde la raíz. En Surefire se anotarán pruebas ejecutadas, fallos, errores y omitidas. En JaCoCo se comprobará al menos un 75 % de cobertura de líneas por módulo Maven con código de producción y se recogerá también la cobertura de instrucciones y ramas.
 
-Los resultados se añadirán a «Informes de pruebas» con fecha, commit o PR, métricas por módulo, capturas de Surefire y JaCoCo y enlaces a las issues de fallos que correspondan.
+<img width="972" height="169" alt="image" src="https://github.com/user-attachments/assets/e60c7382-3372-493a-8cd1-01a7a7075596" />
+<img width="924" height="130" alt="image" src="https://github.com/user-attachments/assets/a4c46dd1-2480-4149-84dd-3781b5575909" />
+
