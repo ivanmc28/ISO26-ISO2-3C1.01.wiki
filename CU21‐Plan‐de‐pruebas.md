@@ -29,3 +29,5 @@ Se aplicó *each use*. Se parte de un escenario válido y se varía cada entrada
 Las pruebas automatizadas se ejecutan con JUnit Jupiter. En `servidor` se comprueban el registro, el historial y la API HTTP. En `cliente` se comprueban el cliente HTTP y el formulario JavaFX con Monocle. El 23/11/2026 también se comprobó manualmente el flujo de búsqueda y edición, el DNI duplicado, el nombre vacío y el fallo de conexión.
 
 #### Capturas de Surefire y JaCoCo
+<img width="973" height="66" alt="image" src="https://github.com/user-attachments/assets/6bdc0987-4e6d-49ae-b6e7-f1dec45a8044" />
+<img width="935" height="42" alt="image" src="https://github.com/user-attachments/assets/6b717613-8d92-46c6-aafe-755a3f74e80f" />
