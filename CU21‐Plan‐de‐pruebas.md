@@ -27,3 +27,5 @@ Verificar que el personal de Admisión puede localizar una ficha por su DNI y mo
 Se aplicó *each use*. Se parte de un escenario válido y se varía cada entrada relevante por separado para identificar la causa de cada rechazo. Se mantienen los escenarios de varias operaciones para comprobar el cambio de DNI, la recuperación tras un error y el orden del historial.
 
 Las pruebas automatizadas se ejecutan con JUnit Jupiter. En `servidor` se comprueban el registro, el historial y la API HTTP. En `cliente` se comprueban el cliente HTTP y el formulario JavaFX con Monocle. El 23/11/2026 también se comprobó manualmente el flujo de búsqueda y edición, el DNI duplicado, el nombre vacío y el fallo de conexión.
+
+#### Capturas de Surefire y JaCoCo
