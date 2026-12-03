@@ -22,7 +22,7 @@
 | CU18 · Registrar incidencias durante una prueba | [#48](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/48) | |
 | CU19 · Consultar estadísticas de sus solicitudes | [#54](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/54) | |
 | CU20 · Dar de alta pacientes | [#24](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/24) | [Ver plan de pruebas del CU20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU20-Plan-de-pruebas) |
-| CU21 · Modificar los datos de pacientes | [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25) | |
+| CU21 · Modificar los datos de pacientes | [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25) | [Ver plan de prueba del CU 21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU21%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU22 · Dar de baja pacientes | [#26](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/26) | [Ver plan de pruebas del CU 22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU22%E2%80%90Plan%E2%80%90de%E2%80%90pruebas)|
 | CU23 · Asignar citas a las pruebas solicitadas | [#27](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/27) | |
 | CU24 · Reprogramar citas | [#28](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/28) | |
