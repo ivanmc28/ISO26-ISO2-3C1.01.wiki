@@ -8,3 +8,4 @@
 ## [[Plan de gestion de configuracion]]
 ## [[Informe de pruebas]]
 ## [[Gestión de calidad]]
+## [[Análisis y diseño]]
