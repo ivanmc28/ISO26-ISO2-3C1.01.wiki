@@ -13,7 +13,7 @@
 | CU09 · Comunicar incidencias y responder encuestas de satisfacción | [#44](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/44) | |
 | CU10 · Consultar pruebas de seguimiento y revisiones periódicas | [#50](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/50) | |
 | CU11 · Solicitar pruebas diagnósticas | [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34) | |
-| CU12 · Prescribir pruebas de seguimiento periódicas | [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35) | |
+| CU12 · Prescribir pruebas de seguimiento periódicas | [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35) | [Ver plan de pruebas del CU12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU12%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU13 · Consultar el estado de sus solicitudes de pruebas | [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36) | |
 | CU14 · Consultar las agendas de realización disponibles | [#37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/37) | |
 | CU15 · Crear informes de las pruebas | [#45](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/45) | |
