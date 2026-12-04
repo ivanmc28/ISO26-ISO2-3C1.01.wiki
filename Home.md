@@ -19,6 +19,7 @@ El proyecto consiste en desarrollar un Sistema Integral de Gestión de Radiodiag
 7. [[Plan de gestion de configuracion]]  
 8. [[Informe de pruebas]]
 9. [[Gestión de calidad]]
+10. [[Análisis y diseño]]
 
 ## 🔧 Tecnologías utilizadas en el proyecto
 
