@@ -53,7 +53,7 @@ It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del mód
 1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 17/11 | 17/11 | integracion 0.1.0 | v0.1.0 · CU37–CU40 | D-006, D-013
 2 | Elaboración | Administración · CU33, CU34 | 23/11 | 03/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU34 | D-012 · JavaFX
 3 | Elaboración | Auditoría · CU35, CU36 | 25/11 | 04/12 | — | it03 0.1.0-SNAPSHOT en rama | — | D-013 · Paralelo con It. 4
-4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | — | cliente y servidor 1.1.0 | v0.1.0 · CU20 | D-011 · JavaFX. D-013 · Adelanto de la release. D-014 · CU20 adelantado
+4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | 04/12 | cliente y servidor 1.1.0 | v0.1.0 · CU20 | D-011 · JavaFX. D-013 · Adelanto de la release. D-014 · CU20 adelantado
 5 | Construcción | Gestión de citas · CU23, CU24, CU25, CU29 | 05/12 | 09/12 | — | Por definir | — | Revisar D-010 porque CU11 ya está integrado
 6 | Construcción | Citas del paciente · CU01, CU02, CU03, CU04 | 05/12 | 10/12 | — | Por definir | — | Paralelo con It. 5, sujeto al contrato de citas
 7 | Construcción | Solicitudes médicas · CU11, CU12, CU13 | 05/12 | 07/12 | — | it07 0.1.0 | v0.1.0 · CU11 | D-014 · CU11 adelantado
