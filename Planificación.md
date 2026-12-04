@@ -46,6 +46,8 @@ Cálculo de días: Horas totales divididas entre 48.
 Al planificar el proyecto, usar agentes de IA cambia bastante cómo calculamos los tiempos. Como la herramienta nos genera el código, ahorramos muchas horas a la hora de programar y preparar las pruebas base. A cambio, el equipo humano se centra mucho más en el análisis y el diseño, dejando muy claros los diagramas para que el agente sepa exactamente qué tiene que hacer. Además, hemos dejado tiempo extra para revisar a fondo el código que nos devuelve y corrgir sus fallos, evitando confiarnos demasiado. En cuanto al dinero, los 12.984 € del presupuesto final cubren solo nuestras horas de trabajo (calculadas a una media de 26 €/hora para los 6 miembros del equipo), ya que la IA nos sale gratis usando la licencia de la UCLM en lugar de pagar por ella.
 
 ## Nueva planificación
+La planificación incorpora la replanificación de D-006 y el solapamiento de iteraciones recogido en D-013. Las fechas corresponden a 2026. El fin real se registra cuando se completa y verifica todo el alcance de la iteración. Una versión puede incluir casos de uso de una iteración que siga abierta.
+
 
 It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release publicada | Decisión de desviación
 -- | -- | -- | -- | -- | -- | -- | -- | --
