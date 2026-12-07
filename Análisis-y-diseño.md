@@ -3,8 +3,10 @@
 ### CU17 - registrar la realización de pruebas diagnósticas
 
 #### Análisis
+<img width="1296" height="696" alt="CU17-analisis" src="https://github.com/user-attachments/assets/4248cd27-0d4c-499e-aa28-01cc901f3268" />
 
 #### Diseño
+<img width="2181" height="1614" alt="CU17-diseno" src="https://github.com/user-attachments/assets/efdbf536-ab72-42a2-9b55-5e17cdd4978e" />
 
 ### CU20 – Dar de alta pacientes
 
