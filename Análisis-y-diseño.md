@@ -1,5 +1,11 @@
 # Análisis y diseño
 
+### CU17 - registrar la realización de pruebas diagnósticas
+
+#### Análisis
+
+#### Diseño
+
 ### CU20 – Dar de alta pacientes
 
 #### Análisis
