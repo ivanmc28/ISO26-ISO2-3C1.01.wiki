@@ -1,6 +1,12 @@
 # Análisis y diseño
 
-### CU17 - registrar la realización de pruebas diagnósticas
+### CU15 – Crear informes de las prueba
+
+#### Análisis
+
+#### Diseño
+
+### CU17 - Registrar la realización de pruebas diagnósticas
 
 #### Análisis
 <img width="1296" height="696" alt="CU17-analisis" src="https://github.com/user-attachments/assets/4248cd27-0d4c-499e-aa28-01cc901f3268" />
