@@ -36,8 +36,12 @@
 | 23/11/2026 | PR #64 (`develop`) | `servidor` | 48 | 0 | 0 | 83% | 68% | Ninguna |
 
 ### Capturas de los informes 
-* **Informe Surefire:**
-  *<img width="1542" height="286" alt="image" src="https://github.com/user-attachments/assets/0f7ac0a7-fa2c-4bdf-805e-5ea766c61034" />*
+* **Informe servidor surefire y JACOCO:**
+ *<img width="1570" height="231" alt="image" src="https://github.com/user-attachments/assets/dc22b237-48bf-4eef-a697-447e9e5487cf" />*
+ *<img width="1227" height="201" alt="image" src="https://github.com/user-attachments/assets/1bc2ec11-9687-4364-8c51-609453e07b86" />*
 
-* **Informe JaCoCo:**
-  *<img width="1215" height="217" alt="image" src="https://github.com/user-attachments/assets/2b92c98a-d913-4261-8fa5-23344843d886" />*
+
+* **Informe cliente surefire y JACOCO:**
+ 
+ *<img width="1555" height="281" alt="image" src="https://github.com/user-attachments/assets/3b68c69a-961e-4122-b246-6f376e79ffb6" />*
+ *<img width="1172" height="193" alt="image" src="https://github.com/user-attachments/assets/015a860b-ea6d-471f-8e5f-4c7000e76776" />*
