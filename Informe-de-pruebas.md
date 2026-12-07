@@ -18,7 +18,7 @@
 | CU14 · Consultar las agendas de realización disponibles | [#37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/37) | |
 | CU15 · Crear informes de las pruebas | [#45](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/45) | |
 | CU16 · Consultar informes e imágenes de sus pacientes | [#46](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/46) | |
-| CU17 · Registrar la realización de una prueba | [#47](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/47) | |
+| CU17 · Registrar la realización de una prueba | [#47](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/47) | [Ver plan de pruebas del CU17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Plan%E2%80%90CU17)|
 | CU18 · Registrar incidencias durante una prueba | [#48](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/48) | |
 | CU19 · Consultar estadísticas de sus solicitudes | [#54](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/54) | |
 | CU20 · Dar de alta pacientes | [#24](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/24) | [Ver plan de pruebas del CU20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU20-Plan-de-pruebas) |
