@@ -36,4 +36,4 @@
 
 ### Resultados de pruebas y cobertura
 
-Pendiente de ejecutar las pruebas del CU17. Se añadirá la fecha, la referencia al commit o PR, los resultados de Surefire por módulo y la cobertura de líneas, instrucciones y ramas de JaCoCo. El umbral del proyecto es del 75 % de cobertura de líneas por módulo con código de producción.
+.
