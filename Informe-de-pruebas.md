@@ -34,7 +34,7 @@
 | CU30 · Generar informes de ocupación de agendas | [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51) | |
 | CU31 · Generar informes de tiempos de espera | [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52) | |
 | CU32 · Generar informes de cancelaciones | [#53](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/53) | |
-| CU33 · Configurar parámetros del sistema | [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20) | |
+| CU33 · Configurar parámetros del sistema | [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20) | [fff](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU33-%E2%80%93-Configurar-par%C3%A1metros-del-sistema) |
 | CU34 · Gestionar roles y permisos | [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21) | [Ver plan de pruebas del CU34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU34-%E2%80%93-Gestionar-roles-y-permisos) |
 | CU35 · Registrar y auditar las actividades del sistema | [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22) | |
 | CU36 · Registrar y auditar los accesos a datos clínicos | [#23](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/23) | |
