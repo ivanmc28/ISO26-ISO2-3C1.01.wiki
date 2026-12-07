@@ -36,4 +36,4 @@
 
 ### Resultados de pruebas y cobertura
 
-.
+<img width="1050" height="116" alt="image" src="https://github.com/user-attachments/assets/98eaddd2-e7e4-478a-9019-f68d40a43c87" />
