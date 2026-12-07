@@ -50,4 +50,5 @@
 
 ### Resultados de pruebas y cobertura
 
-Pendiente de ejecución. Registrar fecha y commit o PR, pruebas ejecutadas, fallos, errores y omitidas, y cobertura de líneas, instrucciones y ramas en cada módulo modificado. Adjuntar las capturas de Surefire y JaCoCo e indicar si cada módulo modificado alcanza el mínimo del 75 % de cobertura de líneas. Enlazar las issues de fallos que se abran.
+<img width="1047" height="116" alt="image" src="https://github.com/user-attachments/assets/3cc42269-6398-4809-8a5b-bcbeec97017d" />
+<img width="1036" height="120" alt="image" src="https://github.com/user-attachments/assets/96bbc915-a2be-4f2b-ae13-4e211df4994a" />
