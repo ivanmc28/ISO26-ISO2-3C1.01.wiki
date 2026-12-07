@@ -3,8 +3,10 @@
 ### CU15 – Crear informes de las prueba
 
 #### Análisis
+<img width="1464" height="657" alt="CU15-analisis" src="https://github.com/user-attachments/assets/9f6ee2e0-0c9e-4a9c-a3ad-5d4e9ca27642" />
 
 #### Diseño
+<img width="1752" height="1686" alt="CU15-diseno" src="https://github.com/user-attachments/assets/b06fee1a-b87d-4aac-825a-be5bb39b35b2" />
 
 ### CU17 - Registrar la realización de pruebas diagnósticas
 
