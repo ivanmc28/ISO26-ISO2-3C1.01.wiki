@@ -133,6 +133,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Prescribe una prueba de seguimiento e indica su periodicidad.
 - **Resultado y criterio CA-01:** El sistema registra el seguimiento y genera la necesidad de nuevas citas al corresponder.
 - **Plan de pruebas (CU12-P01 → CA-01):** Simular el vencimiento de una revisión y comprobar que se genera una nueva necesidad de cita.
+- **Análisis y diseño:** [diagramas de CU12](Análisis-y-diseño#cu12--prescribir-pruebas-de-seguimiento-periódicas)
 
 ## CU13
 

@@ -1,5 +1,19 @@
 # Análisis y diseño
 
+### CU12 – Prescribir pruebas de seguimiento periódicas
+
+#### Análisis
+Prescripción, seguimiento periódico y necesidad de cita.
+
+![CU12-analisis](imagenes/CU12-analisis.png)
+
+#### Diseño
+Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/seguimientos` y los servicios de `it07` que generan las solicitudes pendientes.
+
+![CU12-diseno-clases](imagenes/CU12-diseno-clases.png)
+
+![CU12-diseno-secuencia](imagenes/CU12-diseno-secuencia.png)
+
 ### CU15 – Crear informes de las prueba
 
 #### Análisis
