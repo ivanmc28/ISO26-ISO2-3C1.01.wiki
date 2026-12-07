@@ -37,7 +37,7 @@
 | CU33 · Configurar parámetros del sistema | [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20) | [Ver plan de pruebas del CU33](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU33-%E2%80%93-Configurar-par%C3%A1metros-del-sistema) |
 | CU34 · Gestionar roles y permisos | [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21) | [Ver plan de pruebas del CU34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU34-%E2%80%93-Gestionar-roles-y-permisos) |
 | CU35 · Registrar y auditar las actividades del sistema | [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22) | |
-| CU36 · Registrar y auditar los accesos a datos clínicos | [#23](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/23) | |
+| CU36 · Registrar y auditar los accesos a datos clínicos | [#23](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/23) | [Ver plan de pruebas del CU34] (https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU36-%E2%80%93-Registrar-y-auditar-los-accesos-a-datos-cl%C3%ADnicos) |
 | CU37 · Integración con SSO | [#16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/16) | |
 | CU38 · Integración con la HCE | [#17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/17) | |
 | CU39 · Integración con admisión de pacientes | [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18) | |
