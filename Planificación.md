@@ -66,3 +66,22 @@ It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del mód
 12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | 09/12 | it12 0.1.0 | v0.1.0 · CU30 | D-014 · CU30 adelantado
 13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | Por definir | — | —
 14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | Según los módulos incluidos | — | Entrega el 15/12
+
+
+| It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release publicada | Decisión de desviación |
+|---|---|---|---|---|---|---|---|---|
+| 0 | Inicio | Visión, requisitos, Maven y configuración | 19/10 | 31/10 | Cerrada al 09/11, según D-006 | POM padre 0.1.0 | — | D-006 |
+| 1 | Elaboración | Integraciones · CU37–CU40 | 17/11 | 17/11 | 17/11 | integracion 0.1.0 | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU37–CU40 | D-006, D-013 |
+| 2 | Elaboración | Administración · CU33, CU34 | 23/11 | 03/12 | 04/12 | cliente y servidor 1.1.0 | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU34. CU33 en `develop`, pendiente de release | D-012 · JavaFX |
+| 3 | Elaboración | Auditoría · CU35, CU36 | 25/11 | 04/12 | 07/12 | it03 0.1.0 (CU35) · 0.2.0-SNAPSHOT (CU36) | [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) · CU35. CU36 pendiente de release | D-013 · Paralelo con It. 4 |
+| 4 | Elaboración | Pacientes · CU20, CU21, CU22 | 26/11 | 04/12 | 04/12 | cliente y servidor 1.2.0 | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU20. [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) · CU21 y CU22 | D-011 · JavaFX. D-013 · Adelanto de la release. D-014 · CU20 adelantado. D-017 · Release de cierre de la It. 4 |
+| 5 | Construcción | Gestión de citas · CU23, CU24, CU25, CU29 | 05/12 | 09/12 | — | Por definir | — | Revisar D-010 porque CU11 ya está integrado |
+| 6 | Construcción | Citas del paciente · CU01, CU02, CU03, CU04 | 05/12 | 10/12 | — | Por definir | — | Paralelo con It. 5, sujeto al contrato de citas |
+| 7 | Construcción | Solicitudes médicas · CU11, CU12, CU13 | 05/12 | 07/12 | 08/12 | it07 0.1.0 (CU11) · 0.2.0-SNAPSHOT (CU12, CU13). cliente 1.3.0-SNAPSHOT | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU11 | D-014 · CU11 adelantado. D-017 · CU12 empezado el 04/12. D-019 · Reparto de CU12. D-024 · CU13 |
+| 8 | Construcción | Agendas y listas de espera · CU14, CU26, CU27, CU28 | 05/12 | 08/12 | — | agendas 0.1.0-SNAPSHOT | — | D-014 · CU14, CU26 y CU27 adelantados |
+| 9 | Construcción | Notificaciones · CU05, CU06, CU07 | 07/12 | 11/12 | — | Por definir | — | Traslado de CU09 pendiente de aprobar |
+| 10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | — | Por definir | — | — |
+| 11 | Construcción | Seguimiento del paciente · CU08, CU10, CU09 | 07/12 | 11/12 | — | it11 0.1.0-SNAPSHOT en rama | — | D-014 · CU10 adelantado. Traslado de CU09 pendiente de aprobar |
+| 12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | — | it12 0.1.0 (CU30). CU31 y CU32 en `develop`, subida a 0.2.0-SNAPSHOT pendiente | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU30 | D-014 · CU30 adelantado. CU31 y CU32 también empezados el 23/11 |
+| 13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | Por definir | — | — |
+| 14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | Según los módulos incluidos | — | Entrega el 15/12 |
