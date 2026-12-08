@@ -63,6 +63,6 @@ It. | Fase | Casos de uso | Inicio | Fin previsto | Fin real | Versión del mód
 9 | Construcción | Notificaciones · CU05, CU06, CU07 | 07/12 | 11/12 | — | Por definir | — | Traslado de CU09 pendiente de aprobar
 10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | — | Por definir | — | —
 11 | Construcción | Seguimiento del paciente · CU08, CU10, CU09 | 07/12 | 11/12 | — | it11 0.1.0-SNAPSHOT en rama | — | D-014 · CU10 adelantado. Traslado de CU09 pendiente de aprobar
-12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | — | it12 0.1.0 | v0.1.0 · CU30 | D-014 · CU30 adelantado
+12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | 09/12 | it12 0.1.0 | v0.1.0 · CU30 | D-014 · CU30 adelantado
 13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | Por definir | — | —
 14 | Transición | Integración final, regresión, despliegue y manual | 12/12 | 14/12 | — | Según los módulos incluidos | — | Entrega el 15/12
