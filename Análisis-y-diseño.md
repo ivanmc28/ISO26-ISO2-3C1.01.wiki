@@ -41,6 +41,13 @@ Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/seguimien
 #### Diseño
 <img width="2181" height="1614" alt="CU17-diseno" src="https://github.com/user-attachments/assets/efdbf536-ab72-42a2-9b55-5e17cdd4978e" />
 
+### CU18 – Registrar incidencias durante una prueba
+#### Análisis
+<img width="1625" height="1025" alt="CU18-analisis" src="https://github.com/user-attachments/assets/8024a252-4128-483e-a49b-e0292665ea8a" />
+
+###Diseño
+<img width="2529" height="1646" alt="CU18-diseno" src="https://github.com/user-attachments/assets/beedef6c-28d8-4e88-bae9-8e66f60dc7a7" />
+
 ### CU20 – Dar de alta pacientes
 
 #### Análisis
