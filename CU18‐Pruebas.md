@@ -89,3 +89,6 @@ En `consultar` solo varían el estado y la existencia de incidencias. Se prueban
 ## Estado tras un error
 
 En cada caso de rechazo de los bloques 2 y 3 se comprueba que `consultar` devuelve las mismas incidencias que antes de la operación fallida. En CP18-12 se comprueba, además, que el estado de la solicitud sigue siendo `PENDIENTE`.
+
+## Resultado de los tests
+<img width="1123" height="111" alt="image" src="https://github.com/user-attachments/assets/8c397ce7-55c0-4a2f-875b-a2d04371352c" />
