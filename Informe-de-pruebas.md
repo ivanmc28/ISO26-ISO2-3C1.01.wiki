@@ -19,7 +19,7 @@
 | CU15 · Crear informes de las pruebas | [#45](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/45) | [Ver plan de pruebas del CU15](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Pruebas%E2%80%90CU15) |
 | CU16 · Consultar informes e imágenes de sus pacientes | [#46](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/46) | [Ver plan de pruebas del CU16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Pruebas%E2%80%90CU16) |
 | CU17 · Registrar la realización de una prueba | [#47](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/47) | [Ver plan de pruebas del CU17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Plan%E2%80%90CU17)|
-| CU18 · Registrar incidencias durante una prueba | [#48](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/48) | |
+| CU18 · Registrar incidencias durante una prueba | [#48](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/48) | [Ver plan de pruebas del CU18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU18%E2%80%90Pruebas) |
 | CU19 · Consultar estadísticas de sus solicitudes | [#54](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/54) | |
 | CU20 · Dar de alta pacientes | [#24](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/24) | [Ver plan de pruebas del CU20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU20-Plan-de-pruebas) |
 | CU21 · Modificar los datos de pacientes | [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25) | [Ver plan de pruebas del CU 21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU21%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
