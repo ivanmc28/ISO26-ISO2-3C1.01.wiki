@@ -25,12 +25,13 @@ Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/seguimien
 ### CU16 – Consultar informes e imágenes de sus pacientes
 
 #### Análisis
-[Diagrama de clases de análisis del CU16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/feature/CU16/docs/diagramas/CU16-analisis.png)
+<img width="1670" height="1115" alt="CU16-analisis" src="https://github.com/user-attachments/assets/cb003542-8a1f-4108-af4e-902db4480d24" />
 
 
 #### Diseño
-- [Secuencia de consulta desde JavaFX](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/feature/CU16/docs/diagramas/CU16-diseno.png)
-- [Secuencia de autorización, auditoría y recuperación de recursos](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/feature/CU16/docs/diagramas/CU16-diseno-secuencia-servicio.png)
+<img width="2180" height="1545" alt="CU16-diseno" src="https://github.com/user-attachments/assets/78217fe9-e1c4-4e2e-be15-e8ccce1dd58b" />
+<img width="2789" height="1844" alt="CU16-diseno-secuencia-servicio" src="https://github.com/user-attachments/assets/ab04f59b-a222-4907-8eec-f91116f3ca85" />
+
 
 ### CU17 - Registrar la realización de pruebas diagnósticas
 
