@@ -1,6 +1,6 @@
 # Diseño de pruebas · CU18 – Registrar incidencias durante una prueba
 
-**Requisito:** RF18 · **Iteración:** 10 · **Módulo:** `it10` · **Issue:** #NN
+**Requisito:** RF18 · **Iteración:** 10 · **Módulo:** `it10` · **Issue:** #48
 
 ## Comportamiento esperado
 
