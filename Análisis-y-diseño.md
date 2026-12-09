@@ -1,5 +1,9 @@
 # Análisis y diseño
 
+Esta página reúne los diagramas UML de análisis y diseño del proyecto, organizados por caso de uso. Los diagramas de análisis representan los conceptos del dominio, sus relaciones y responsabilidades. Los de diseño muestran cómo colaboran las clases y los componentes para realizar cada caso de uso.
+
+> **Cómo ver los diagramas a tamaño completo.** La wiki ajusta las imágenes al ancho de la página. Para leer las etiquetas y los detalles, haz clic derecho sobre el diagrama y selecciona **«Abrir imagen en una pestaña nueva»**.
+
 ### CU12 – Prescribir pruebas de seguimiento periódicas
 
 #### Análisis
