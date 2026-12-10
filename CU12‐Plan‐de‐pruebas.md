@@ -71,7 +71,7 @@ El médico prescribe una prueba de seguimiento con los datos de una solicitud (C
 
 ## Resultado de los tests
 
-CU12 ya está en `develop` (PR [#85](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/85) y arreglo en [#100](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/100)). Los datos son de la última ejecución, en la que el servidor de seguimientos ya usa el puerto 8086.
+CU12 ya está en `develop` (PR [#85](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/85) y arreglo en [#100](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/100)). Los datos son de la última ejecución, en la que el servidor de seguimientos usa el puerto 8088.
 
 Ejecución de `mvn -B clean verify` en `feature/CU11` (PR [#105](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/105)) el 08/12/2026, sobre `develop` con CU32 ya fusionado: `BUILD SUCCESS`, 482 pruebas entre todos los módulos, 0 fallos y 0 errores.
 
