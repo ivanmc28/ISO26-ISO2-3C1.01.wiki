@@ -61,7 +61,7 @@ La planificación incorpora la replanificación de D-006 y el solapamiento de it
 | 7 | Construcción | Solicitudes médicas · CU11, CU12, CU13 | 05/12 | 07/12 | 07/12 | it07 0.1.0 (CU11) · 0.2.0-SNAPSHOT (CU12, CU13). cliente 1.3.0-SNAPSHOT | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU11 | D-014 · CU11 adelantado. D-017 · CU12 empezado el 04/12. D-019 · Reparto de CU12. D-024 · CU13 |
 | 8 | Construcción | Agendas y listas de espera · CU14, CU26, CU27, CU28 | 05/12 | 08/12 | — | agendas 0.1.0-SNAPSHOT | — | D-014 · CU14, CU26 y CU27 adelantados |
 | 9 | Construcción | Notificaciones · CU05, CU06, CU07 | 07/12 | 11/12 | — | Por definir | — | Traslado de CU09 pendiente de aprobar |
-| 10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | — | Por definir | — | — |
+| 10 | Construcción | Realización e informes clínicos · CU17, CU18, CU15, CU16 | 07/12 | 10/12 | 10/12 | Por definir | — | 0.1.0 |
 | 11 | Construcción | Seguimiento del paciente · CU08, CU10, CU09 | 07/12 | 11/12 | — | it11 0.1.0-SNAPSHOT en rama | — | D-014 · CU10 adelantado. Traslado de CU09 pendiente de aprobar |
 | 12 | Construcción | Informes de gestión · CU30, CU31, CU32 | 07/12 | 09/12 | 09/12 | it12 0.1.0 (CU30). CU31 y CU32 en `develop`, subida a 0.2.0-SNAPSHOT pendiente | [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · CU30 | D-014 · CU30 adelantado. CU31 y CU32 también empezados el 23/11 |
 | 13 | Construcción | Estadísticas · CU19, CU41 | 09/12 | 11/12 | — | Por definir | — | — |
