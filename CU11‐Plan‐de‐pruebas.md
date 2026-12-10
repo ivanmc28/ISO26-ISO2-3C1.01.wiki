@@ -1,0 +1,65 @@
+# Diseño de pruebas · CU11 – Solicitar pruebas diagnósticas
+
+**Requisito:** RF11 · **Iteración:** 7 · **Módulos:** `it07` y `cliente` · **Issue:** [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34)
+
+## Comportamiento esperado
+
+El médico solicita una prueba diagnóstica para un paciente dado de alta indicando el tipo de prueba, la indicación clínica, la justificación y la prioridad (`URGENTE`, `PREFERENTE` u `ORDINARIO`). La solicitud queda `PENDIENTE` y a nombre del médico, y después se consulta en CU13.
+
+## Bloque 1 · Registro en `SolicitudPruebas`
+
+El servicio de pacientes se simula en los tests (`ServicioPacientes`).
+
+| Escenario | Entradas | Resultado esperado | Técnica |
+|---|---|---|---|
+| Solicitud válida | Paciente de alta, indicación, justificación y prioridad | Estado PENDIENTE, registrada y recuperable por id | Clases de equivalencia |
+| Cada prioridad | URGENTE, PREFERENTE, ORDINARIO | Aceptada con la prioridad indicada | Clases de equivalencia |
+| Indicación clínica ausente | null, vacía, en blanco | IllegalArgumentException | Valores límite |
+| Justificación ausente | null, vacía, en blanco | IllegalArgumentException | Valores límite |
+| Prioridad ausente | null | IllegalArgumentException | Clases de equivalencia |
+| DNI o tipo de prueba ausentes | null, vacío, en blanco | IllegalArgumentException | Valores límite |
+| Paciente no dado de alta | DNI desconocido | IllegalStateException, sin registro | Clases de equivalencia |
+| Datos inválidos | Indicación vacía | No se consulta al servicio ni se registra | Conjetura de errores |
+| Varias solicitudes | Mismo paciente, DNI con espacios y minúsculas | Ids distintos, DNI normalizado, listado por paciente | Conjetura de errores |
+
+## Bloque 2 · Operación HTTP en `ServidorSolicitudes` (`POST /solicitudes`)
+
+El médico de la sesión envía un formulario `application/x-www-form-urlencoded` con `dni`, `tipoPrueba`, `indicacion`, `justificacion` y `prioridad` (`URGENTE`, `PREFERENTE` u `ORDINARIO`). La solicitud queda a su nombre y en estado `PENDIENTE`, y se ve después en la consulta de CU13.
+
+| ID | Regla | Entradas | Resultado esperado | Técnica |
+|---|---|---|---|---|
+| CP11-10 | Alta válida | Médico con sesión, paciente de alta, prioridad `PREFERENTE` | `201` con `id=1&estado=PENDIENTE`; se guardan médico, DNI normalizado, prueba, indicación, justificación y prioridad | Clases de equivalencia |
+| CP11-11 | Campos obligatorios | Cada campo vacío por separado | `400` con el mensaje del campo y nada registrado | Valores límite |
+| CP11-12 | Prioridad y paciente | Prioridad `ALTA`; DNI que no está de alta | `400` «La prioridad no es válida»; `409` «El paciente no está dado de alta» | Clases de equivalencia |
+| CP11-13 | Solo médicos | Cada rol distinto de `MEDICO`; sin sesión | `403`; `401`; nada registrado | Clases de equivalencia |
+
+## Bloque 3 · Pantalla JavaFX (`AplicacionSolicitarPrueba`)
+
+Formulario con DNI del paciente, prueba, indicación clínica, justificación y un desplegable de prioridad. «Enviar solicitud» comprueba que no falte nada antes de llamar al servidor.
+
+| ID | Regla | Entradas | Resultado esperado | Técnica |
+|---|---|---|---|---|
+| CP11-14 | Contrato con el servidor | Cliente contra un servidor HTTP de prueba | Envía `POST` con la sesión Bearer y el formulario codificado (`&` y tildes); muestra el número de la solicitud o el error del servidor | Clases de equivalencia |
+| CP11-15 | Prioridades | Abrir la pantalla | Urgente, Preferente y Ordinario, sin ninguna elegida | Clases de equivalencia |
+| CP11-16 | Envío correcto | Formulario completo | Botón bloqueado hasta la respuesta; mensaje con el número; se limpia la prueba y se conserva el paciente | Clases de equivalencia |
+| CP11-17 | Datos que faltan | Cada campo en blanco por separado | «Falta …» con el primer campo vacío, sin llamar al servidor | Valores límite |
+| CP11-18 | Errores | Respuesta `409` y fallo de conexión | Se muestra el mensaje, el formulario no se borra y se puede reenviar | Conjetura de errores |
+
+**Ejecución:** `mvn -B verify` desde la raíz.
+
+## Resultado de los tests
+
+Ejecución de `mvn -B clean verify` en `feature/CU11` (PR [#105](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/105)) el 08/12/2026, sobre `develop` con CU32 ya fusionado: `BUILD SUCCESS`, 482 pruebas entre todos los módulos, 0 fallos y 0 errores.
+
+| Módulo | Pruebas | Fallos | Errores | Cobertura de líneas | Cobertura de ramas |
+|---|:---:|:---:|:---:|:---:|:---:|
+| `it07` | 114 | 0 | 0 | 94,71 % | 95,85 % |
+| `cliente` | 83 | 0 | 0 | 95,29 % | 84,76 % |
+
+Mínimo exigido: 75 % de líneas por módulo.
+
+**Informes de JaCoCo**
+
+![JaCoCo de it07](imagenes/CU11-jacoco-it07.png)
+
+![JaCoCo de cliente](imagenes/CU11-jacoco-cliente.png)

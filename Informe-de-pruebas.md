@@ -12,9 +12,9 @@
 | CU08 · Consultar el historial de pruebas realizadas | [#49](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/49) | |
 | CU09 · Comunicar incidencias y responder encuestas de satisfacción | [#44](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/44) | |
 | CU10 · Consultar pruebas de seguimiento y revisiones periódicas | [#50](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/50) | |
-| CU11 · Solicitar pruebas diagnósticas | [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34) | |
+| CU11 · Solicitar pruebas diagnósticas | [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34) | [Ver plan de pruebas del CU11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU11%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU12 · Prescribir pruebas de seguimiento periódicas | [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35) | [Ver plan de pruebas del CU12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU12%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
-| CU13 · Consultar el estado de sus solicitudes de pruebas | [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36) | |
+| CU13 · Consultar el estado de sus solicitudes de pruebas | [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36) | [Ver plan de pruebas del CU13](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU13%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU14 · Consultar las agendas de realización disponibles | [#37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/37) | |
 | CU15 · Crear informes de las pruebas | [#45](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/45) | [Ver plan de pruebas del CU15](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Pruebas%E2%80%90CU15) |
 | CU16 · Consultar informes e imágenes de sus pacientes | [#46](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/46) | [Ver plan de pruebas del CU16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Pruebas%E2%80%90CU16) |
@@ -31,9 +31,9 @@
 | CU27 · Gestionar las listas de espera | [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39) | |
 | CU28 · Gestionar las prioridades de las pruebas | [#40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/40) | |
 | CU29 · Gestionar los huecos de agenda | [#30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/30) | |
-| CU30 · Generar informes de ocupación de agendas | [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51) | |
-| CU31 · Generar informes de tiempos de espera | [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52) | |
-| CU32 · Generar informes de cancelaciones | [#53](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/53) | |
+| CU30 · Generar informes de ocupación de agendas | [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51) | [Ver plan de pruebas del CU30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU30%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU31 · Generar informes de tiempos de espera | [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52) | [Ver plan de pruebas del CU31](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU31%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU32 · Generar informes de cancelaciones | [#53](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/53) | [Ver plan de pruebas del CU32](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU32%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU33 · Configurar parámetros del sistema | [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20) | [Ver plan de pruebas del CU33](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU33-%E2%80%93-Configurar-par%C3%A1metros-del-sistema) |
 | CU34 · Gestionar roles y permisos | [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21) | [Ver plan de pruebas del CU34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU34-%E2%80%93-Gestionar-roles-y-permisos) |
 | CU35 · Registrar y auditar las actividades del sistema | [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22) | |

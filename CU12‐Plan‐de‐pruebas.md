@@ -38,6 +38,8 @@ El médico prescribe una prueba de seguimiento con los datos de una solicitud (C
 |---|---|---|---|---|
 | CP12-16 | Solo los del paciente | Seguimientos de dos pacientes y DNI con espacios y minúsculas | Devuelve solo los activos del paciente indicado, en orden de alta | Equivalencia |
 | CP12-17 | Sin resultados | DNI nulo, DNI sin seguimientos e identificador inexistente | Lista vacía o sin próxima revisión | Conjetura de errores |
+| CP12-30 | Activos con próxima revisión | Seguimientos de dos pacientes, uno con una revisión ya generada | Una sola operación devuelve los activos del paciente con la fecha de su próxima revisión | Equivalencia |
+| CP12-31 | Seguimiento terminado | Seguimiento de 1 revisión que se genera tras consultarlo | Deja de aparecer en la consulta | Transición de estado |
 
 ## Bloque 4 · Operación HTTP en `ServidorSeguimientos`
 
@@ -52,6 +54,7 @@ El médico prescribe una prueba de seguimiento con los datos de una solicitud (C
 | CP12-23 | Datos no válidos | Fecha pasada o mal escrita, `cada` 0, 1001 o no numérico, unidad o prioridad desconocidas, `revisiones` y `fin` a la vez o ninguno | `400` | Equivalencia y valores límite (*each use*) |
 | CP12-24 | Paciente no dado de alta | DNI desconocido | `409` | Equivalencia |
 | CP12-25 | Método, ruta y tamaño | `DELETE`, ruta desconocida y cuerpo de más de 4096 bytes | `405`, `404` y `413` | Conjetura de errores y valores límite |
+| CP12-32 | Consulta tras la última revisión | Seguimiento de 1 revisión ya generada y `GET` del paciente | `200` con lista vacía, sin error | Transición de estado |
 
 ## Bloque 5 · Pantalla JavaFX
 
@@ -65,3 +68,23 @@ El médico prescribe una prueba de seguimiento con los datos de una solicitud (C
 **Combinaciones.** Se usa *each use*: en cada rechazo se invalida un solo dato y el resto se mantiene válido, para saber qué lo provocó.
 
 **Ejecución:** `mvn -B verify` desde la raíz. Cobertura mínima de líneas por módulo: 75 %.
+
+## Resultado de los tests
+
+CU12 ya está en `develop` (PR [#85](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/85) y arreglo en [#100](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/100)). Los datos son de la última ejecución, en la que el servidor de seguimientos ya usa el puerto 8086.
+
+Ejecución de `mvn -B clean verify` en `feature/CU11` (PR [#105](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/105)) el 08/12/2026, sobre `develop` con CU32 ya fusionado: `BUILD SUCCESS`, 482 pruebas entre todos los módulos, 0 fallos y 0 errores.
+
+| Módulo | Pruebas | Fallos | Errores | Cobertura de líneas | Cobertura de ramas |
+|---|:---:|:---:|:---:|:---:|:---:|
+| `it07` | 114 | 0 | 0 | 94,71 % | 95,85 % |
+| `cliente` | 83 | 0 | 0 | 95,29 % | 84,76 % |
+
+Mínimo exigido: 75 % de líneas por módulo.
+
+**Informes de JaCoCo**
+
+![JaCoCo de it07](imagenes/CU11-jacoco-it07.png)
+
+![JaCoCo de cliente](imagenes/CU11-jacoco-cliente.png)
+
