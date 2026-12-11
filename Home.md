@@ -71,7 +71,7 @@ Las versiones de Java, Git y Maven corresponden al entorno local comprobado. Las
 
 | 📄 Documento | 🔗 Enlace |
 |-------------|-----------|
-| Trabajo teórico 1 | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/Documents/ISOFT2-26-27-ET.01-3C1.01.docx?d=we89cd049419a4187824e4313b1a612dc&csf=1&web=1&e=WLR6pr) |
+| Trabajo teórico 1 | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alvaro_garcia68_alu_uclm_es/IQBJ0JzomkGHQYJOQxOxphLcAR8OMlzNbaO5a3VYLJyUVhs?e=TZXgOe) |
 
 ## 🧪 Parte Testing
 
@@ -79,6 +79,6 @@ Repositorios del segundo trabajo teórico y de las prácticas de testing del gru
 
 | Problema | Repositorio | Documento |
 | --- | --- | --- |
-| 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3C967469-BA67-4D20-A035-AB0384C845A4%7D&file=Document%206.docx&action=editNew&mobileredirect=true&wdPreviousSession=4aa000ed-2284-4f09-9ee3-b90142e56cb0&wdPreviousSessionSrc=AppHomeWeb) |
-| 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BCF145405-BDB9-42EF-A0C7-B93BF4B4A0A7%7D&file=Document%206.docx&action=editNew&mobileredirect=true&wdPreviousSession=4aa000ed-2284-4f09-9ee3-b90142e56cb0&wdPreviousSessionSrc=AppHomeWeb) |
-| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/alvaro_garcia68_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B9BA0E61B-96BB-436D-AE3C-FC4B8BFED319%7D&file=ISO2-2026-Grupo3C1.01-Testing-P3.docx&action=default&mobileredirect=true&wdPreviousSession=4baac2a3-64da-41fe-b763-ba2fe55b4ae6&wdPreviousSessionSrc=AppHomeWeb) |
+| 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alvaro_garcia68_alu_uclm_es/IQBpdJY8Z7ogTaA1qwOEyEWkAaixvYCylOnc6EgnUHw_jIU?e=oD5dX3) |
+| 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alvaro_garcia68_alu_uclm_es/IQAFVBTPub3vQqDHuTv0tKCnAZqKtTcb5KDrYwc5c5_kqWo?e=xUMJ7n) |
+| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alvaro_garcia68_alu_uclm_es/IQAb5qCbu5ZtQ648_EuL_tMZAeugs-8ZWfeCWG47uHqceB4?e=kzNLud) |
