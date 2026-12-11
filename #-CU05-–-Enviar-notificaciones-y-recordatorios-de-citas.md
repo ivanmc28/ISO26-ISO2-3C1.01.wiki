@@ -1,17 +1,44 @@
-<html>
-<body>
-<!--StartFragment--><p style="margin: 0px 0px 16px; margin-block: 0px 16px; color: rgb(204, 204, 204); font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Issue: #41<br>Objetivo: Comprobar que el sistema genera recordatorios para citas próximas vigentes, incluye la fecha, la hora y el tipo de prueba, excluye las citas canceladas y evita duplicar avisos al repetir la generación.</p><h2 style="line-height: normal; font-size: 16.003px; font-weight: 600; margin: 1.5em 0px 0.875em; font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; color: rgb(204, 204, 204); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Clases de equivalencia, valores límite y conjetura de errores</h2><div class="monaco-scrollable-element rendered-markdown-table-scroll-wrapper" role="presentation" style="width: 910.016px; margin-bottom: 16px; color: rgb(204, 204, 204); font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; position: relative; overflow: hidden;"><div style="overflow: hidden;">
-Entrada o condición | Clase | Valores de prueba
--- | -- | --
-Cita vigente en estado CITADA dentro de la ventana de antelación | Válida | Cita futura incluida en la ventana configurada
-Cita fuera de la ventana de antelación | No válida para generar aviso | Cita posterior al límite de antelación
-Estado de la solicitud | Válida | CITADA
-Estado de la solicitud | No válida para generar aviso | CANCELADA, PENDIENTE o REALIZADA
-Datos del recordatorio | Válida | DNI, fecha, hora y tipo de prueba informados a partir de la cita
-Ejecución repetida para la misma cita | Conjetura de errores | Generar los recordatorios dos veces para la misma solicitud y hora
-Ventana de antelación | No válida | Duration.ZERO
-Transición de cancelación | Válida / no válida | CITADA a CANCELADA; intento de cancelar una solicitud PENDIENTE
+Issue: #41  
+Objetivo: Comprobar que el sistema genera recordatorios para citas próximas vigentes, incluye la fecha, la hora y el tipo de prueba, excluye las citas canceladas y evita duplicar avisos al repetir la generación.
 
-</div><div role="presentation" aria-hidden="true" class="invisible scrollbar horizontal" style="opacity: 0; pointer-events: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); position: absolute; width: 910px; height: 8px; left: 0px; bottom: 0px;"><div class="slider" style="background: none 0% 0% / auto repeat scroll padding-box border-box rgba(121, 121, 121, 0.4); border-radius: 4px; position: absolute; top: 0px; left: 0px; height: 8px; transform: translate3d(0px, 0px, 0px); contain: strict; width: 910px;"></div></div><div role="presentation" aria-hidden="true" class="invisible scrollbar vertical" style="opacity: 0; pointer-events: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); z-index: 14; position: absolute; width: 0px; height: 101px; right: 0px; top: 0px;"><div class="slider" style="background: none 0% 0% / auto repeat scroll padding-box border-box rgba(121, 121, 121, 0.4); border-radius: 4px; position: absolute; top: 0px; left: 0px; width: 8px; transform: translate3d(0px, 0px, 0px); contain: strict; height: 101px;"></div></div></div><p style="margin: 0px 0px 16px; margin-block: 0px 16px; color: rgb(204, 204, 204); font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><em>(Ejecución de<span> </span><code style="font-family: Consolas, &quot;Courier New&quot;, monospace; font-size: 10.998px; color: rgb(215, 186, 125); padding: 2px 4px; border-radius: 4px; border: 2.38879px rgb(215, 186, 125); white-space: pre-wrap; background-color: rgba(255, 255, 255, 0.1);">mvn -B -pl it09 -am verify</code>:<span> </span><code style="font-family: Consolas, &quot;Courier New&quot;, monospace; font-size: 10.998px; color: rgb(215, 186, 125); padding: 2px 4px; border-radius: 4px; border: 2.38879px rgb(215, 186, 125); white-space: pre-wrap; background-color: rgba(255, 255, 255, 0.1);">BUILD SUCCESS</code>, 390 pruebas totales entre los módulos del reactor, 0 fallos, 0 errores y 0 omitidas. Los controles de cobertura JaCoCo se superaron.)</em></p><h3 style="line-height: normal; font-size: 13px; font-weight: 600; margin: 1.5em 0px 0.875em; font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; color: rgb(204, 204, 204); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Capturas de los informes</h3><ul style="padding-inline-start: 24px; margin-bottom: 0px; color: rgb(204, 204, 204); font-family: &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(37, 37, 38); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="margin: 4px 0px;"><strong style="font-weight: 600;">Informe Surefire y JaCoCo:</strong><span> </span>Pendiente de adjuntar las capturas generadas para esta ejecución.</li></ul><!--EndFragment-->
-</body>
-</html>
+## Clases de equivalencia, valores límite y conjetura de errores
+
+| Entrada o condición | Clase | Valores de prueba |
+| :--- | :--- | :--- |
+| Cita vigente en estado `CITADA` dentro de la ventana de antelación | Válida | Cita futura incluida en la ventana configurada |
+| Cita fuera de la ventana de antelación | No válida para generar aviso | Cita posterior al límite de antelación |
+| Estado de la solicitud | Válida | `CITADA` |
+| Estado de la solicitud | No válida para generar aviso | `CANCELADA`, `PENDIENTE` o `REALIZADA` |
+| Datos del recordatorio | Válida | DNI, fecha, hora y tipo de prueba informados a partir de la cita |
+| Ejecución repetida para la misma cita | Conjetura de errores | Generar los recordatorios dos veces para la misma solicitud y hora |
+| Ventana de antelación | No válida | `Duration.ZERO` |
+| Transición de cancelación | Válida / no válida | `CITADA` a `CANCELADA`; intento de cancelar una solicitud `PENDIENTE` |
+
+Criterio de combinación: Se comprueban por separado la generación para una cita próxima, la exclusión por estado, la deduplicación y la validación de la ventana de antelación.
+
+## Casos de prueba
+
+Datos base ficticios: Solicitud con paciente `12345678Z`, prueba `Resonancia`, hueco futuro y hora actual controlada (`2026-12-01T10:00`). La ventana de antelación se proporciona al servicio en cada ejecución.
+
+| ID | Caso | Pasos y datos | Resultado esperado |
+| :--- | :--- | :--- | :--- |
+| CP-CU05-01 | Generación de recordatorio para cita próxima | Generar avisos para una cita en estado `CITADA` cuyo inicio está dentro de la ventana de un día. | Se crea un recordatorio con el DNI del paciente, la fecha, la hora de inicio y el tipo de prueba. |
+| CP-CU05-02 | Cita fuera de la ventana | Incluir una cita `CITADA` con inicio posterior al límite de antelación. | No se genera ningún recordatorio para esa cita. |
+| CP-CU05-03 | Exclusión de citas no vigentes | Incluir citas en estados `CANCELADA`, `PENDIENTE` y `REALIZADA`, todas dentro de la ventana. | No se genera ni registra ningún recordatorio. |
+| CP-CU05-04 | Deduplicación de recordatorios | Ejecutar dos veces la generación para la misma cita, con la misma solicitud y hora. | La primera ejecución genera un recordatorio; la segunda no crea otro. El registro conserva un único aviso. |
+| CP-CU05-05 | Validación de antelación | Invocar la generación con `Duration.ZERO`. | Se lanza `IllegalArgumentException`. |
+| CP-CU05-06 | Transición a cita cancelada | Intentar cancelar una solicitud `PENDIENTE`; después, marcarla `CITADA` y cancelarla. | Se rechaza la cancelación desde `PENDIENTE`; la transición desde `CITADA` deja la solicitud en estado `CANCELADA`. |
+
+Alcance de la verificación: Implementado en `it09` mediante `ServicioRecordatorios`, `RegistroRecordatorios` y `RecordatorioCita`. Las pruebas de CU05 están en `ServicioRecordatoriosTest` (4 pruebas); la transición a `CANCELADA` se verifica en `SolicitudPruebasTest` y en la prueba parametrizada de `ServidorSolicitudesTest`. La ventana de antelación la proporciona quien invoque el servicio. No se implementó ni probó el envío por correo, SMS u otro canal externo.
+
+## Evolución de resultados y cobertura
+
+| Fecha | PR / Commit | Módulo | Tests | Fallos | Errores | Cobertura Sentencias | Cobertura Ramas | Incidencias |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| 11/12/2026 | Verificación local (PR pendiente) | `it09` | 4 | 0 | 0 | JaCoCo: supera el umbral mínimo del 75% de líneas | No disponible | Ninguna en la ejecución final |
+
+*(Ejecución de `mvn -B -pl it09 -am verify`: `BUILD SUCCESS`, 390 pruebas totales entre los módulos del reactor, 0 fallos, 0 errores y 0 omitidos. Los controles de cobertura JaCoCo se superaron.)*
+
+## Capturas de los informes
+
+* Informe Surefire y JaCoCo: Pendiente de adjuntar las capturas generadas para esta ejecución.
