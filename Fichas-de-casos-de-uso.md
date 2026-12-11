@@ -1,4 +1,4 @@
-[Volver a Requisitos y casos de uso](Requisitos-y-casos-de-uso#requisitos) · [Planificación](Planificaci%C3%B3n)
+[Volver a Requisitos y casos de uso](Requisitos-y-casos-de-uso#requisitos-funcionales) · [Planificación](Planificaci%C3%B3n)
 
 Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están pendientes de ejecución.
 
