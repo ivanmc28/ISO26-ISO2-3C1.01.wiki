@@ -4,6 +4,20 @@ Esta página reúne los diagramas UML de análisis y diseño del proyecto, organ
 
 > **Cómo ver los diagramas a tamaño completo.** La wiki ajusta las imágenes al ancho de la página. Para leer las etiquetas y los detalles, haz clic derecho sobre el diagrama y selecciona **«Abrir imagen en una pestaña nueva»**.
 
+### CU11 – Solicitar pruebas diagnósticas
+
+#### Análisis
+El médico registra una solicitud de prueba para un paciente dado de alta; la solicitud queda pendiente de cita.
+
+![CU11-analisis](imagenes/CU11-analisis.png)
+
+#### Diseño
+Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/solicitudes` (puerto 8087) y el servicio `SolicitudPruebas` de `it07`.
+
+![CU11-diseno-clases](imagenes/CU11-diseno-clases.png)
+
+![CU11-diseno-secuencia](imagenes/CU11-diseno-secuencia.png)
+
 ### CU12 – Prescribir pruebas de seguimiento periódicas
 
 #### Análisis
@@ -17,6 +31,20 @@ Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/seguimien
 ![CU12-diseno-clases](imagenes/CU12-diseno-clases.png)
 
 ![CU12-diseno-secuencia](imagenes/CU12-diseno-secuencia.png)
+
+### CU13 – Consultar el estado de sus solicitudes de pruebas
+
+#### Análisis
+El médico consulta sus solicitudes, con todas o filtrando por estado.
+
+![CU13-analisis](imagenes/CU13-analisis.png)
+
+#### Diseño
+Usa el mismo servidor `/solicitudes` que CU11 (petición GET) y devuelve solo las solicitudes del médico autenticado.
+
+![CU13-diseno-clases](imagenes/CU13-diseno-clases.png)
+
+![CU13-diseno-secuencia](imagenes/CU13-diseno-secuencia.png)
 
 ### CU15 – Crear informes de las prueba
 
@@ -78,3 +106,41 @@ Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/seguimien
 
 #### Diseño
 <img width="1674" height="1612" alt="CU22-diseno" src="https://github.com/user-attachments/assets/ebf28948-8c89-428d-b52c-32e36af0ee3f" />
+
+### CU30 – Generar informes de ocupación de agendas
+
+#### Análisis
+El personal administrativo obtiene, para un periodo, el porcentaje de franjas ocupadas de cada agenda y puede exportarlo a CSV.
+
+![CU30-analisis](imagenes/CU30-analisis.png)
+
+#### Diseño
+Colaboración entre la pantalla JavaFX (`cliente`), el servidor HTTP `/informes/ocupacion` (puerto 8085) y `InformeOcupacion` de `it12`.
+
+![CU30-diseno-clases](imagenes/CU30-diseno-clases.png)
+
+![CU30-diseno-secuencia](imagenes/CU30-diseno-secuencia.png)
+
+### CU31 – Generar informes de tiempos de espera
+
+#### Análisis
+Para un periodo y, opcionalmente, un tipo de prueba, se calcula el tiempo medio y máximo entre la solicitud y la cita.
+
+![CU31-analisis](imagenes/CU31-analisis.png)
+
+#### Diseño
+Servicio `InformeTiemposEspera` de `it12`; los datos llegan por la interfaz `FuenteEsperas`.
+
+![CU31-diseno](imagenes/CU31-diseno.png)
+
+### CU32 – Generar informes de cancelaciones
+
+#### Análisis
+Para un periodo se cuentan las citas canceladas, agrupadas por motivo y con su porcentaje.
+
+![CU32-analisis](imagenes/CU32-analisis.png)
+
+#### Diseño
+Servicio `InformeCancelaciones` de `it12`; los datos llegan por la interfaz `FuenteCancelaciones`.
+
+![CU32-diseno](imagenes/CU32-diseno.png)

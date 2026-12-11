@@ -122,6 +122,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Indica la prueba, su indicación clínica, justificación y prioridad y envía la solicitud.
 - **Resultado y criterio CA-01:** La solicitud queda registrada con esos datos.
 - **Plan de pruebas (CU11-P01 → CA-01):** Enviar una solicitud preferente y comprobar prioridad, justificación y paciente en el registro.
+- **Análisis y diseño:** [diagramas de CU11](Análisis-y-diseño#cu11--solicitar-pruebas-diagnósticas)
 
 ## CU12
 
@@ -145,6 +146,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Abre sus solicitudes y selecciona una.
 - **Resultado y criterio CA-01:** El sistema muestra su estado actual.
 - **Plan de pruebas (CU13-P01 → CA-01):** Consultar dos solicitudes en estados distintos y comprobar que cada una muestra el estado correcto.
+- **Análisis y diseño:** [diagramas de CU13](Análisis-y-diseño#cu13--consultar-el-estado-de-sus-solicitudes-de-pruebas)
 
 ## CU14
 
@@ -332,6 +334,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Selecciona el periodo y genera el informe.
 - **Resultado y criterio CA-01:** El informe refleja la ocupación de las agendas seleccionadas.
 - **Plan de pruebas (CU30-P01 → CA-01):** Generar el informe con huecos ocupados y libres conocidos y contrastar los totales.
+- **Análisis y diseño:** [diagramas de CU30](Análisis-y-diseño#cu30--generar-informes-de-ocupación-de-agendas)
 
 ## CU31
 
@@ -343,6 +346,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Selecciona el periodo y genera el informe.
 - **Resultado y criterio CA-01:** El sistema presenta los tiempos de espera obtenidos de los registros.
 - **Plan de pruebas (CU31-P01 → CA-01):** Generar el informe con fechas de prueba conocidas y contrastar los tiempos calculados.
+- **Análisis y diseño:** [diagramas de CU31](Análisis-y-diseño#cu31--generar-informes-de-tiempos-de-espera)
 
 ## CU32
 
@@ -354,6 +358,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 - **Flujo principal:** Selecciona el periodo y genera el informe.
 - **Resultado y criterio CA-01:** El informe incluye las cancelaciones que corresponden al periodo.
 - **Plan de pruebas (CU32-P01 → CA-01):** Preparar citas canceladas y activas y comprobar que solo se contabilizan las canceladas del periodo.
+- **Análisis y diseño:** [diagramas de CU32](Análisis-y-diseño#cu32--generar-informes-de-cancelaciones)
 
 ## CU33
 
