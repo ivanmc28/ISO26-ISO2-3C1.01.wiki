@@ -1,3 +1,4 @@
+## [[Inicio|Home]]
 ## [[Equipo y roles]]  
 ## [[Actas de reuniones]]  
 ## [[Requisitos y casos de uso]]  
