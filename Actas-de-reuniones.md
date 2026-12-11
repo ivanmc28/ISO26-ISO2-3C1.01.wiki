@@ -6,10 +6,11 @@ Esta página reúne las actas de las reuniones del equipo. Cada acta recoge los 
 
 | Nº | Acta | Fase · Iteración | Temas principales | Decisiones |
 |---|---|---|---|---|
-| 1 | [Acta 26/10](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-26-10) | Inicio · It. 0 | Definición de los requisitos y creación de los casos de uso | D-003 |
-| 2 | [Acta 09/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-09-11) | Inicio · It. 0 | Agrupación de casos de uso y módulos, replanificación, responsables de la gestión de configuración y características de calidad | D-004 a D-007 |
-| 3 | [Acta 30/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-30%E2%80%9011) | Elaboración · It. 4 | Planificación y trabajo en paralelo, versionado de módulos y primera release, arquitectura, pruebas y calidad | D-008 a D-014 |
-| 4 | [Acta 07/12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-07-12) | Construcción · It. 5 a 12 | Cierre de la iteración 4 y v0.2.0, decisiones de diseño, procedimiento de cierre de releases, desviaciones y estado de Construcción | D-015 a D-024 |
+| 1 | [Acta 19/10](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-19-10) | Inicio · It. 0 | Creación del proyecto en Maven y estructura de módulos servidor y cliente | D-001, D-002 |
+| 2 | [Acta 26/10](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-26-10) | Inicio · It. 0 | Definición de los requisitos y creación de los casos de uso | D-003 |
+| 3 | [Acta 09/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-09-11) | Inicio · It. 0 | Agrupación de casos de uso y módulos, replanificación, responsables de la gestión de configuración y características de calidad | D-004 a D-007 |
+| 4 | [Acta 30/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-30%E2%80%9011) | Elaboración · It. 4 | Planificación y trabajo en paralelo, versionado de módulos y primera release, arquitectura, pruebas y calidad | D-008 a D-014 |
+| 5 | [Acta 07/12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-07-12) | Construcción · It. 5 a 12 | Cierre de la iteración 4 y v0.2.0, decisiones de diseño, procedimiento de cierre de releases, desviaciones y estado de Construcción | D-015 a D-024 |
 
 ## 📝 Formato de las actas
 
