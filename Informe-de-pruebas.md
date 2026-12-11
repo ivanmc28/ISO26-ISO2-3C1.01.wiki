@@ -27,8 +27,8 @@
 | CU23 · Asignar citas a las pruebas solicitadas | [#27](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/27) | |
 | CU24 · Reprogramar citas | [#28](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/28) | |
 | CU25 · Cancelar citas | [#29](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/29) | |
-| CU26 · Gestionar las agendas de los médicos por día | [#38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/38) | |
-| CU27 · Gestionar las listas de espera | [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39) | |
+| CU26 · Gestionar las agendas de los médicos por día | [#38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/38) | [Ver plan de pruebas del CU26](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU26%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU27 · Gestionar las listas de espera | [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39) | [Ver plan de pruebas del CU27](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU27%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU28 · Gestionar las prioridades de las pruebas | [#40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/40) | |
 | CU29 · Gestionar los huecos de agenda | [#30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/30) | |
 | CU30 · Generar informes de ocupación de agendas | [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51) | [Ver plan de pruebas del CU30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU30%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
