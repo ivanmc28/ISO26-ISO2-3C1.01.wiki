@@ -117,7 +117,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Solicitar pruebas diagnósticas**
 
 - **Requisito:** RF11 · **Actor:** Médico
-- **Iteración:** 7 · **Módulo:** it07 v0.1.0 · **Issue:** [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34)
+- **Iteración:** 7 · **Módulo:** it07 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34)
 - **Precondición:** Médico autorizado con un paciente seleccionado.
 - **Flujo principal:** Indica la prueba, su indicación clínica, justificación y prioridad y envía la solicitud.
 - **Resultado y criterio CA-01:** La solicitud queda registrada con esos datos.
@@ -217,7 +217,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Dar de alta pacientes**
 
 - **Requisito:** RF20 · **Actor:** Personal Administrativo
-- **Iteración:** 4 · **Módulo:** it04 v0.1.0 · **Issue:** [#24](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/24)
+- **Iteración:** 4 · **Módulo:** cliente y servidor 1.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#24](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/24)
 - **Precondición:** Paciente aún sin alta en el sistema.
 - **Flujo principal:** Introduce los datos de alta y confirma.
 - **Resultado y criterio CA-01:** El sistema registra al paciente.
@@ -327,7 +327,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Generar informes de ocupación de agendas**
 
 - **Requisito:** RF30 · **Actor:** Personal Administrativo
-- **Iteración:** 12 · **Módulo:** it12 v0.1.0 · **Issue:** [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51)
+- **Iteración:** 12 · **Módulo:** it12 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51)
 - **Precondición:** Periodo con agendas y citas registradas.
 - **Flujo principal:** Selecciona el periodo y genera el informe.
 - **Resultado y criterio CA-01:** El informe refleja la ocupación de las agendas seleccionadas.
@@ -371,7 +371,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Gestionar roles y permisos**
 
 - **Requisito:** RF34 · **Actor:** Administrador del sistema
-- **Iteración:** 2 · **Módulo:** it02 v0.1.0 · **Issue:** [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21)
+- **Iteración:** 2 · **Módulo:** cliente y servidor 1.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21)
 - **Precondición:** Administrador con acceso a roles y usuarios.
 - **Flujo principal:** Edita la asignación de un rol o sus permisos y guarda.
 - **Resultado y criterio CA-01:** El sistema aplica los permisos resultantes.
@@ -404,7 +404,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Integración con SSO**
 
 - **Requisito:** RF37 · **Actor:** Usuario autenticado mediante SSO; administrador responsable de la integración
-- **Iteración:** 1 · **Módulo:** it01 v0.1.0 · **Issue:** [#16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/16)
+- **Iteración:** 1 · **Módulo:** integracion 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/16)
 - **Precondición:** Proveedor SSO de pruebas disponible.
 - **Flujo principal:** El usuario inicia sesión mediante SSO y el sistema procesa la identidad recibida.
 - **Resultado y criterio CA-01:** Una identidad válida inicia sesión con los permisos que le corresponden.
@@ -415,7 +415,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Integración con la HCE**
 
 - **Requisito:** RF38 · **Actor:** Administrador del sistema
-- **Iteración:** 1 · **Módulo:** it01 v0.1.0 · **Issue:** [#17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/17)
+- **Iteración:** 1 · **Módulo:** integracion 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/17)
 - **Precondición:** Conector HCE de pruebas disponible.
 - **Flujo principal:** El sistema solicita al conector la información clínica a la que tiene acceso.
 - **Resultado y criterio CA-01:** La información recibida queda asociada al paciente correcto.
@@ -426,7 +426,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Integración con admisión de pacientes**
 
 - **Requisito:** RF39 · **Actor:** Administrador del sistema
-- **Iteración:** 1 · **Módulo:** it01 v0.1.0 · **Issue:** [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18)
+- **Iteración:** 1 · **Módulo:** integracion 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18)
 - **Precondición:** Conector de admisión de pruebas disponible.
 - **Flujo principal:** El sistema consulta el registro de admisión del paciente.
 - **Resultado y criterio CA-01:** El sistema recupera los datos de admisión correspondientes.
@@ -437,7 +437,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Integración con RIS/PACS**
 
 - **Requisito:** RF40 · **Actor:** Administrador del sistema
-- **Iteración:** 1 · **Módulo:** it01 v0.1.0 · **Issue:** [#19](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/19)
+- **Iteración:** 1 · **Módulo:** integracion 0.1.0 · **Release:** [v0.1.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.1.0) · **Issue:** [#19](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/19)
 - **Precondición:** Conector RIS/PACS de pruebas disponible.
 - **Flujo principal:** El sistema solicita los recursos de un estudio al conector.
 - **Resultado y criterio CA-01:** El sistema presenta los recursos disponibles del estudio solicitado.
