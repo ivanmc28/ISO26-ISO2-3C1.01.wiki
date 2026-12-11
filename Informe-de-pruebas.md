@@ -38,8 +38,8 @@
 | CU34 · Gestionar roles y permisos | [#21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/21) | [Ver plan de pruebas del CU34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU34-%E2%80%93-Gestionar-roles-y-permisos) |
 | CU35 · Registrar y auditar las actividades del sistema | [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22) | |
 | CU36 · Registrar y auditar los accesos a datos clínicos | [#23](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/23) | [Ver plan de pruebas del CU36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU36-%E2%80%93-Registrar-y-auditar-los-accesos-a-datos-cl%C3%ADnicos) |
-| CU37 · Integración con SSO | [#16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/16) | |
-| CU38 · Integración con la HCE | [#17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/17) | |
-| CU39 · Integración con admisión de pacientes | [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18) | |
-| CU40 · Integración con RIS/PACS | [#19](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/19) | |
+| CU37 · Integración con SSO | [#16](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/16) | [Ver plan de pruebas del CU37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU37%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU38 · Integración con la HCE | [#17](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/17) | [Ver plan de pruebas del CU38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU38%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU39 · Integración con admisión de pacientes | [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18) | [Ver plan de pruebas del CU39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU39%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
+| CU40 · Integración con RIS/PACS | [#19](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/19) | [Ver plan de pruebas del CU40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU40%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU41 · Generar estadísticas globales y reportes de uso | [#55](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/55) | |
