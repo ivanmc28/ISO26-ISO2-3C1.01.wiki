@@ -128,7 +128,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Prescribir pruebas de seguimiento periódicas**
 
 - **Requisito:** RF12 · **Actor:** Médico
-- **Iteración:** 7 · **Módulo:** it07 v0.1.0 · **Issue:** [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35)
+- **Iteración:** 7 · **Módulo:** it07 0.2.0 y cliente 1.3.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35)
 - **Precondición:** Médico autorizado con un paciente seleccionado.
 - **Flujo principal:** Prescribe una prueba de seguimiento e indica su periodicidad.
 - **Resultado y criterio CA-01:** El sistema registra el seguimiento y genera la necesidad de nuevas citas al corresponder.
@@ -140,7 +140,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Consultar el estado de sus solicitudes de pruebas**
 
 - **Requisito:** RF13 · **Actor:** Médico
-- **Iteración:** 7 · **Módulo:** it07 v0.1.0 · **Issue:** [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36)
+- **Iteración:** 7 · **Módulo:** it07 0.2.0 y cliente 1.3.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36)
 - **Precondición:** Médico con solicitudes registradas.
 - **Flujo principal:** Abre sus solicitudes y selecciona una.
 - **Resultado y criterio CA-01:** El sistema muestra su estado actual.
@@ -151,7 +151,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Consultar las agendas de realización disponibles**
 
 - **Requisito:** RF14 · **Actor:** Médico
-- **Iteración:** 8 · **Módulo:** it08 v0.1.0 · **Issue:** [#37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/37)
+- **Iteración:** 8 · **Módulo:** agendas 0.1.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#37](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/37)
 - **Precondición:** Médico autorizado con acceso a agendas.
 - **Flujo principal:** Indica la agenda o fecha que desea consultar.
 - **Resultado y criterio CA-01:** El sistema muestra la disponibilidad correspondiente.
@@ -228,7 +228,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Modificar los datos de pacientes**
 
 - **Requisito:** RF21 · **Actor:** Personal Administrativo
-- **Iteración:** 4 · **Módulo:** it04 v0.1.0 · **Issue:** [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25)
+- **Iteración:** 4 · **Módulo:** cliente y servidor 1.2.0 · **Release:** [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) · **Issue:** [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25)
 - **Precondición:** Paciente registrado.
 - **Flujo principal:** Busca al paciente, modifica los datos y guarda.
 - **Resultado y criterio CA-01:** El sistema conserva los datos actualizados.
@@ -239,7 +239,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Dar de baja pacientes**
 
 - **Requisito:** RF22 · **Actor:** Personal Administrativo
-- **Iteración:** 4 · **Módulo:** it04 v0.1.0 · **Issue:** [#26](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/26)
+- **Iteración:** 4 · **Módulo:** cliente y servidor 1.2.0 · **Release:** [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) · **Issue:** [#26](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/26)
 - **Precondición:** Paciente activo registrado.
 - **Flujo principal:** Selecciona al paciente y confirma la baja.
 - **Resultado y criterio CA-01:** El sistema registra la baja.
@@ -283,7 +283,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Gestionar las agendas de los médicos por día**
 
 - **Requisito:** RF26 · **Actor:** Personal Administrativo
-- **Iteración:** 8 · **Módulo:** it08 v0.1.0 · **Issue:** [#38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/38)
+- **Iteración:** 8 · **Módulo:** agendas 0.1.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/38)
 - **Precondición:** Agenda de un médico disponible para edición.
 - **Flujo principal:** Selecciona el médico y la fecha y registra un cambio en la agenda.
 - **Resultado y criterio CA-01:** El sistema conserva el cambio en la fecha seleccionada.
@@ -294,7 +294,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Gestionar las listas de espera**
 
 - **Requisito:** RF27 · **Actor:** Personal Administrativo
-- **Iteración:** 8 · **Módulo:** it08 v0.1.0 · **Issue:** [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39)
+- **Iteración:** 8 · **Módulo:** agendas 0.1.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39)
 - **Precondición:** Lista de espera con una solicitud pendiente.
 - **Flujo principal:** Consulta la lista y actualiza la entrada seleccionada.
 - **Resultado y criterio CA-01:** El sistema refleja el cambio en la lista.
@@ -338,7 +338,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Generar informes de tiempos de espera**
 
 - **Requisito:** RF31 · **Actor:** Personal Administrativo
-- **Iteración:** 12 · **Módulo:** it12 v0.1.0 · **Issue:** [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52)
+- **Iteración:** 12 · **Módulo:** it12 0.1.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52)
 - **Precondición:** Periodo con fechas de solicitud y cita registradas.
 - **Flujo principal:** Selecciona el periodo y genera el informe.
 - **Resultado y criterio CA-01:** El sistema presenta los tiempos de espera obtenidos de los registros.
@@ -360,7 +360,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Configurar parámetros del sistema**
 
 - **Requisito:** RF33 · **Actor:** Administrador del sistema
-- **Iteración:** 2 · **Módulo:** it02 v0.1.0 · **Issue:** [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20)
+- **Iteración:** 2 · **Módulo:** cliente 1.3.0 y servidor 1.2.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20)
 - **Precondición:** Administrador con permisos de configuración.
 - **Flujo principal:** Selecciona un parámetro válido, lo modifica y guarda.
 - **Resultado y criterio CA-01:** El sistema conserva la configuración aplicable.
@@ -382,7 +382,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Registrar y auditar las actividades del sistema**
 
 - **Requisito:** RF35 · **Actor:** Administrador del sistema
-- **Iteración:** 3 · **Módulo:** it03 v0.1.0 · **Issue:** [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22)
+- **Iteración:** 3 · **Módulo:** it03 0.1.0 · **Release:** [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) · **Issue:** [#22](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/22)
 - **Precondición:** Operación del sistema sujeta a auditoría.
 - **Flujo principal:** El sistema registra la operación y el administrador consulta el registro.
 - **Resultado y criterio CA-01:** La auditoría permite identificar la operación y su autor.
@@ -393,7 +393,7 @@ Cada ficha corresponde a un requisito funcional. Las pruebas propuestas están p
 **Registrar y auditar los accesos a datos clínicos**
 
 - **Requisito:** RF36 · **Actor:** Administrador del sistema
-- **Iteración:** 3 · **Módulo:** it03 v0.1.0 · **Issue:** [#23](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/23)
+- **Iteración:** 2 · **Módulo:** cliente 1.3.0 y servidor 1.2.0 · **Release:** [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) · **Issue:** [#20](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/20)
 - **Precondición:** Acceso a datos clínicos sujeto a auditoría.
 - **Flujo principal:** El sistema registra el acceso y el administrador consulta el registro.
 - **Resultado y criterio CA-01:** La auditoría permite identificar quién accedió y cuándo.
