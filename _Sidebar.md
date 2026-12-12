@@ -6,6 +6,6 @@
 ## [[Informe de pruebas]]
 ## [[Análisis y diseño]]
 ## [[Decisiones]]  
-## [[Plan de gestión de configuracion]]
+## [[Plan de gestion de configuracion]]
 ## [[Gestión de calidad]]
 ## [[Autoevaluación y experiencia]]
