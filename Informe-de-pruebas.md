@@ -6,7 +6,7 @@
 | CU02 · Confirmar la asistencia a una cita | [#31](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/31) | |
 | CU03 · Solicitar un cambio de cita | [#32](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/32) | |
 | CU04 · Solicitar la cancelación de una cita | [#33](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/33) | |
-| CU05 · Enviar notificaciones y recordatorios de citas | [#41](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/41) | |
+| CU05 · Enviar notificaciones y recordatorios de citas | [#41](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/41) | [Ver plan de pruebas del CU05](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU06-%E2%80%93-Notificar-la-preparaci%C3%B3n-previa-de-la-prueba) |
 | CU06 · Notificar la preparación previa de la prueba | [#42](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/42) | |
 | CU07 · Notificar que un informe está disponible | [#43](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/43) | |
 | CU08 · Consultar el historial de pruebas realizadas | [#49](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/49) | |
