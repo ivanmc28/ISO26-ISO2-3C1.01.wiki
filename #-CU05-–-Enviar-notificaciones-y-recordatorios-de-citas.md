@@ -41,4 +41,6 @@ Alcance de la verificación: Implementado en `it09` mediante `ServicioRecordator
 
 ## Capturas de los informes
 
-* Informe Surefire y JaCoCo: Pendiente de adjuntar las capturas generadas para esta ejecución.
+<img width="1564" height="213" alt="image" src="https://github.com/user-attachments/assets/9885ee63-759f-4765-ac63-05f3d313243b" />
+<img width="1316" height="105" alt="image" src="https://github.com/user-attachments/assets/f4e4d9e7-cfc1-4a68-84e1-93042fc2c1b6" />
+
