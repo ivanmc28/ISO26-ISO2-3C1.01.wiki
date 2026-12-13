@@ -9,9 +9,9 @@
 | CU05 · Enviar notificaciones y recordatorios de citas | [#41](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/41) | [Ver plan de pruebas del CU05](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU05-%E2%80%93-Enviar-notificaciones-y-recordatorios-de-citas)|
 | CU06 · Notificar la preparación previa de la prueba | [#42](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/42) | [Ver plan de pruebas del CU06](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/%23-CU06-%E2%80%93-Notificar-la-preparaci%C3%B3n-previa-de-la-prueba) |
 | CU07 · Notificar que un informe está disponible | [#43](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/43) |  [Ver plan de pruebas del CU07](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU07-%E2%80%93-Notificar-que-un-informe-est%C3%A1-disponible) |
-| CU08 · Consultar el historial de pruebas realizadas | [#49](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/49) | |
+| CU08 · Consultar el historial de pruebas realizadas | [#49](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/49) | [Plan y trazabilidad](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/8a2fd6994dd9229ef937fb8a257ef428a845d52e/docs/pruebas/CU08.md) · [PR #123](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/123) |
 | CU09 · Comunicar incidencias y responder encuestas de satisfacción | [#44](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/44) | |
-| CU10 · Consultar pruebas de seguimiento y revisiones periódicas | [#50](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/50) | |
+| CU10 · Consultar pruebas de seguimiento y revisiones periódicas | [#50](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/50) | [Plan y trazabilidad](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/785ffab829f5f208d2b2b44dadce824f0e1912a4/it11/docs/PLAN_PRUEBAS_CU10.md) · [PR #124](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/124) |
 | CU11 · Solicitar pruebas diagnósticas | [#34](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/34) | [Ver plan de pruebas del CU11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU11%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU12 · Prescribir pruebas de seguimiento periódicas | [#35](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/35) | [Ver plan de pruebas del CU12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU12%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU13 · Consultar el estado de sus solicitudes de pruebas | [#36](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/36) | [Ver plan de pruebas del CU13](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU13%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
@@ -29,7 +29,7 @@
 | CU25 · Cancelar citas | [#29](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/29) | |
 | CU26 · Gestionar las agendas de los médicos por día | [#38](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/38) | [Ver plan de pruebas del CU26](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU26%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU27 · Gestionar las listas de espera | [#39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/39) | [Ver plan de pruebas del CU27](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU27%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
-| CU28 · Gestionar las prioridades de las pruebas | [#40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/40) | |
+| CU28 · Gestionar las prioridades de las pruebas | [#40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/40) | [Plan y trazabilidad](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/4fcacfce85a5f50d2db50aa2a965a5a1cbcdc10a/docs/pruebas/CU28.md) · [PR #122](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/122) |
 | CU29 · Gestionar los huecos de agenda | [#30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/30) | |
 | CU30 · Generar informes de ocupación de agendas | [#51](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/51) | [Ver plan de pruebas del CU30](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU30%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU31 · Generar informes de tiempos de espera | [#52](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/52) | [Ver plan de pruebas del CU31](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU31%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
@@ -43,3 +43,5 @@
 | CU39 · Integración con admisión de pacientes | [#18](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/18) | [Ver plan de pruebas del CU39](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU39%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU40 · Integración con RIS/PACS | [#19](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/19) | [Ver plan de pruebas del CU40](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/CU40%E2%80%90Plan%E2%80%90de%E2%80%90pruebas) |
 | CU41 · Generar estadísticas globales y reportes de uso | [#55](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/55) | |
+
+Verificación integral de CU28, CU08 y CU10 en un checkout local de integración con Java 21 y `mvn -B clean verify`. Se ejecutaron 785 pruebas sin fallos, errores ni omisiones. Los módulos superaron el mínimo de JaCoCo del 75 % de líneas.

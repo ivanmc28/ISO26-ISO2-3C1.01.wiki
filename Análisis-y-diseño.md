@@ -4,6 +4,16 @@ Esta página reúne los diagramas UML de análisis y diseño del proyecto, organ
 
 > **Cómo ver los diagramas a tamaño completo.** La wiki ajusta las imágenes al ancho de la página. Para leer las etiquetas y los detalles, haz clic derecho sobre el diagrama y selecciona **«Abrir imagen en una pestaña nueva»**.
 
+### CU08 – Consultar el historial de pruebas realizadas
+
+El paciente consulta sus pruebas realizadas mediante la sesión SSO. El historial usa la fecha de realización de la solicitud.
+[Diagramas de caso de uso, análisis y diseño](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/8a2fd6994dd9229ef937fb8a257ef428a845d52e/docs/diseno/CU08.puml)
+
+### CU10 – Consultar pruebas de seguimiento y revisiones periódicas
+
+El paciente consulta la periodicidad y las fechas previstas de sus seguimientos. La consulta utiliza las prescripciones de CU12.
+[Diagramas de caso de uso, análisis y diseño](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/785ffab829f5f208d2b2b44dadce824f0e1912a4/docs/diseno/CU10.puml)
+
 ### CU11 – Solicitar pruebas diagnósticas
 
 #### Análisis
@@ -464,6 +474,11 @@ else existe
   end
 end
 ```
+
+### CU28 – Gestionar las prioridades de las pruebas
+
+Admisión cambia la prioridad y registra su autoría. El servicio actualiza la entrada de espera vinculada mediante CU23 y CU27.
+[Diagramas de caso de uso, análisis y diseño](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/4fcacfce85a5f50d2db50aa2a965a5a1cbcdc10a/docs/diseno/CU28.puml)
 
 ### CU37 – Integración con SSO
 
