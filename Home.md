@@ -47,6 +47,8 @@ El detalle de las responsabilidades está en [[Equipo y roles]].
 | [[Gestión de calidad]] | Modelo de calidad (ISO/IEC 25010) y requisitos de calidad |
 | [[Informe de pruebas]] | Planes de prueba por caso de uso y resultados de las ejecuciones |
 | [[Autoevaluación y experiencia]] | Valoración individual de cada integrante sobre el desarrollo |
+| [[Guía de despliegue]] | |
+| [[Manual de usuario]] | |
 
 ## 🔧 Tecnologías utilizadas en el proyecto
 
