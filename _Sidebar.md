@@ -1,5 +1,5 @@
 ## [[Inicio|Home]]
-## [[Guía-de-despliegue]]
+## [[Guía de despliegue]]
 ## [[Equipo y roles]]  
 ## [[Actas de reuniones]] 
 ## [[Planificación]]   
