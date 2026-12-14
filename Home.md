@@ -47,8 +47,8 @@ El detalle de las responsabilidades está en [[Equipo y roles]].
 | [[Gestión de calidad]] | Modelo de calidad (ISO/IEC 25010) y requisitos de calidad |
 | [[Informe de pruebas]] | Planes de prueba por caso de uso y resultados de las ejecuciones |
 | [[Autoevaluación y experiencia]] | Valoración individual de cada integrante sobre el desarrollo |
-| [[Guía de despliegue]] | |
-| [[Manual de usuario]] | |
+| [[Guía de despliegue]] | Requisitos, compilación y arranque de los servidores y las pantallas JavaFX, con puertos, usuarios de demostración y problemas frecuentes |
+| [[Manual de usuario]] | Uso de cada pantalla por perfil (paciente, médico, admisión y administrador), con pasos y mensajes habituales |
 
 ## 🔧 Tecnologías utilizadas en el proyecto
 
