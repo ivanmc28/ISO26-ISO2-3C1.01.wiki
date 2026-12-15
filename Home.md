@@ -18,7 +18,7 @@ El proyecto consiste en desarrollar un Sistema Integral de Gestión de Radiodiag
 | Cliente | SESCAM |
 | Proceso de desarrollo | Proceso Unificado de Desarrollo (PUD) |
 | Repositorio | [ivanmc28/ISO26-ISO2-3C1.01](https://github.com/ivanmc28/ISO26-ISO2-3C1.01) |
-| Última release | [v0.3.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.3.0) |
+| Última release | [v1.0.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v1.0.0) |
 
 ## 👥 Equipo
 
