@@ -11,8 +11,7 @@ Esta página reúne las actas de las reuniones del equipo. Cada acta recoge los 
 | 3 | [Acta 09/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-09-11) | Inicio · It. 0 | Agrupación de casos de uso y módulos, replanificación, responsables de la gestión de configuración y características de calidad | D-004 a D-007 |
 | 4 | [Acta 30/11](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-30%E2%80%9011) | Elaboración · It. 4 | Planificación y trabajo en paralelo, versionado de módulos y primera release, arquitectura, pruebas y calidad | D-008 a D-014 y D-034 |
 | 5 | [Acta 07/12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta-07-12) | Construcción · It. 5 a 12 | Cierre de la iteración 4 y v0.2.0, decisiones de diseño, procedimiento de cierre de releases, desviaciones y estado de Construcción | D-015 a D-024 |
-| 6| [Acta 15/12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta%E2%80%9015%E2%80%9012) | | | |
-
+| 6| [Acta 15/12](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/wiki/Acta%E2%80%9015%E2%80%9012) | Transición · It. 14 | Cierre de Construcción y Transición, publicación de la v1.0.0 y ratificación de decisiones | D-025 a D-039 y D-041 |
 ## 📝 Formato de las actas
 
 Cada acta se crea como una página nueva llamada `Acta-DD-MM` y se añade a la tabla anterior. Sigue esta plantilla:
