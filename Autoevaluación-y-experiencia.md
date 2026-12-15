@@ -105,9 +105,11 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 - **Qué he aprendido / en qué he mejorado:** Técnicamente, he aprendido a diseñar la arquitectura de un proyecto multimódulo con Maven, cuidando las dependencias entre módulos para evitar ciclos y midiendo calidad y cobertura con Surefire y JaCoCo. También he aprendido a aislar los sistemas externos tras interfaces simuladas para que el resto del equipo pudiera trabajar sin depender de ellos, y a trabajar de verdad en un flujo colaborativo con Git Flow (ramas, pull requests, CI y resolución de conflictos).
 
 ### Rodrigo Nieto de la Mata (Ingeniero de pruebas)
-- **Nota individual que creo merecer:** <X / 10>
-- **Justificación:** <…>
-- **Qué he aprendido / en qué he mejorado:** <…>
+- **Nota individual que creo merecer:** 8 / 10
+- **Justificación:** Como ingeniero de pruebas, trabajé en Java en la asignación (CU23), reprogramación (CU24) y cancelación de citas (CU25) y en la gestión de huecos de agenda (CU29), que comparte la disponibilidad con CU14. También trabajé en el cambio de prioridad de las pruebas pendientes y su efecto en la lista de espera de CU27 (CU28), en el historial de pruebas realizadas (CU08) y en la consulta de seguimientos y revisiones periódicas (CU10). Preparé ramas, PR y documentación de requisitos, análisis, diseño y pruebas. Los siete casos están en `develop` y en la v1.0.0, con pruebas unitarias y de integración en JUnit verificadas con Maven y JaCoCo.
+
+  Usé ChatGPT y Codex para analizar el proyecto, generar código y pruebas, ejecutar verificaciones, localizar y corregir errores, preparar documentación y trabajar con GitHub. La integración de las citas se retrasó al encadenar ramas de distintos casos y ajustar las versiones de Maven. El equipo corrigió después un cruce en la lista de espera. Sigue pendiente entregar al paciente el aviso que genera CU24. En CU08 se comprobó en una prueba de integración la fecha registrada por CU17. El servidor de demostración arranca con su propio registro y comparte puerto con CU09.
+- **Qué he aprendido / en qué he mejorado:** A organizar el trabajo en ramas, preparar cambios para revisión y usar la integración continua para detectar fallos entre módulos. Las pruebas me ayudaron a entender qué pasa cuando una cita cambia y hay que mantener al día la solicitud y la agenda. Para otro proyecto, acordaría desde el principio qué datos deben compartir los módulos y probaría su arranque conjunto antes de la entrega.
 
 ### Javier Sánchez-Bermejo Raez (Diseñador de interfaces)
 - **Nota individual que creo merecer:** <7 / 10>
