@@ -120,15 +120,19 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 
 ## 4. Evaluación de la asignatura
 
-- **Valoración general:** <qué nos ha parecido>
+- **Valoración general:** Nos ha parecido una asignatura muy práctica. Es la primera vez que trabajamos seis personas sobre el mismo proyecto durante todo un cuatrimestre, y eso nos ha obligado a organizarnos como en un equipo real: repartir el trabajo, revisar el código de otros y cumplir fechas. Ha sido exigente, sobre todo al final, pero hemos aprendido cosas que vamos a usar fuera de la carrera.
 - **Lo que nos ha gustado:**
-  - <…>
+  - Trabajar con Git Flow, pull requests y revisiones obligatorias. Al principio costaba, pero al final lo teníamos interiorizado.
+  - Que el proyecto fuera grande y con módulos que dependían unos de otros, porque nos obligó a hablar entre nosotros y a documentar las decisiones.
+  - La parte de pruebas: diseñar los casos antes de programar y ver la cobertura con JaCoCo.
 - **Lo que no nos ha gustado:**
-  - <…>
+  - La carga de trabajo se juntó al final del cuatrimestre con los exámenes y las entregas de otras asignaturas.
+  - Mantener alineadas las versiones de Maven entre módulos y ramas nos quitó mucho tiempo que no aportaba al producto.
+  - Algunas partes del enunciado nos dejaron dudas (por ejemplo, qué tenía que ir en `main` y qué en `develop`) y las resolvimos sobre la marcha.
 - **Qué cambiaríamos:**
-  - <…>
-
----
+  - Repartir las entregas a lo largo del cuatrimestre, con hitos intermedios revisados, para que no se acumule todo en las últimas semanas.
+  - Dar desde el principio un ejemplo completo de proyecto multimódulo con su procedimiento de release.
+  - Dedicar una sesión de laboratorio a resolver conflictos de Git y a revisar PR en grupo.
 
 ## 5. Consejos para los alumnos del próximo curso
 
