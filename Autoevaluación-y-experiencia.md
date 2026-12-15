@@ -95,8 +95,8 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 - **Qué he aprendido / en qué he mejorado:** a utilizar Git y GitHub en un proyecto en equipo: trabajar con ramas `feature/`, `bugfix/`, `release/` y `chore/`, abrir pull requests y revisarlos, resolver conflictos, etiquetar versiones y publicar releases
 
 ### Carlos González Navarro (Analista de sistemas)
-- **Nota individual que creo merecer:** 9 / 10
-- **Justificación:** Como analista de sistemas, creo que merezco un 8 porque he cumplido con la captura de requisitos y los modelos de análisis del dominio, sacando además adelante varios casos de uso completos con sus pruebas y documentación en la Wiki y DECISIONS.md. Pese a algunos imprevistos de planificación y conflictos en Git, supe resolverlos a tiempo para mantener el proyecto estable y verificado
+- **Nota individual que creo merecer:** 8.5 / 10
+- **Justificación:** Como analista de sistemas, creo que merezco un 8.5 porque he cumplido con la captura de requisitos y los modelos de análisis del dominio, sacando además adelante varios casos de uso completos con sus pruebas y documentación en la Wiki y DECISIONS.md. Pese a algunos imprevistos de planificación y conflictos en Git, supe resolverlos a tiempo para mantener el proyecto estable y verificado
 - **Qué he aprendido / en qué he mejorado:** Técnicamente, he aprendido a trabajar de verdad en un flujo colaborativo con Git (ramas, Pull Requests y conflictos) y a manejar un proyecto en Maven midiendo calidad y cobertura con Surefire y JaCoCo. Además, he mejorado mucho a la hora de aterrizar requisitos en modelos claros desde el inicio para facilitar las pruebas y la integración con el resto del equipo.
 
 ### Miguel Ángel Molina Soto (Arquitecto)
