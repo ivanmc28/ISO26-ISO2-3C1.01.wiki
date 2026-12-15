@@ -39,11 +39,11 @@
 <!-- Repetir por cada problema importante -->
 
 ### 1.3. GitHub
-- **Flujo de ramas (main / develop / feature / release / chore):** <qué funcionó, qué costó>
-- **Pull requests y revisiones:** <conflictos, aprobaciones, PR grandes…>
-- **Issues y tablero:** <uso real frente a lo planificado>
-- **CI (GitHub Actions):** <fallos de CI, qué los causaba>
-- **Wiki y actas:** <cómo nos organizamos>
+- **Flujo de ramas (main / develop / feature / release / chore):** Funcionó trabajar cada caso de uso en su rama `feature/` y entrar siempre por PR a `develop`. Lo que más nos costó fue el cierre de releases (`release/`, PR a `main`, etiqueta, vuelta a `develop` y rama `chore/` para la siguiente `-SNAPSHOT`), sobre todo mantener alineadas las versiones de los módulos. También costaron los CU dependientes, como CU23 a CU25, que se encadenaron en ramas sobre otras ramas.
+- **Pull requests y revisiones:** Cada PR necesitó revisión y el CI en verde. Al trabajar en paralelo hubo conflictos en `DECISIONS.md`, con números de decisión repetidos que tuvimos que renumerar, y en los POM. Algunos PR crecieron demasiado y hubo que rehacerlos, como el de CU23 (#92, sustituido por #97).
+- **Issues y tablero:** Un issue por caso de uso con la plantilla del proyecto, y otro por cada fallo detectado (#86, #91, #99 y #120), corregido en una rama `bugfix/`.
+- **CI (GitHub Actions):** Ejecuta `mvn -B verify` con Java 21 en cada push y PR. Los fallos venían casi siempre de versiones del POM padre desalineadas entre ramas y de pruebas rotas al integrar módulos que dependían unos de otros.
+- **Wiki y actas:** Una página por acta con plantilla común y un índice. Las decisiones se registran en `DECISIONS.md` con su enlace al acta, y los planes y resultados de pruebas, en páginas de la wiki por caso de uso.
 
 ### 1.4. Maven
 - **Estructura multimódulo y POM padre:** <problemas con versiones, `<parent>`, dependencias internas>
