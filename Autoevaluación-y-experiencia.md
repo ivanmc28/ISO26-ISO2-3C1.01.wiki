@@ -64,23 +64,23 @@
 
 ### 2.2. Traza de un requisito funcional (de requisito a release)
 
-**Requisito elegido:** <RF-xx – nombre>
+**Requisito elegido:** RF21 – Modificar los datos de los pacientes registrados
 
 | Paso | Artefacto | Enlace |
 |---|---|---|
-| 1 | Requisito funcional | <enlace a la wiki> |
-| 2 | Caso de uso y ficha | <CUxx> |
-| 3 | Diagramas de análisis y diseño | <enlace> |
-| 4 | Issue | <#nº> |
-| 5 | Rama `feature/CUxx` | <enlace> |
-| 6 | Commits principales | <hash> |
-| 7 | Pruebas JUnit, tabla de casos y resultados | <enlace a docs/pruebas/CUxx.md / Informes de pruebas> |
-| 8 | Pull request a `develop` (CI en verde y aprobación) | <PR #nº> |
-| 9 | Rama `release/x.y.z` y PR a `main` | <enlace> |
-| 10 | Etiqueta y Release en GitHub | <vX.Y.Z> |
-| 11 | Acta en la que se registra | <fecha> |
+| 1 | Requisito funcional | [RF21 en Requisitos y casos de uso](Requisitos-y-casos-de-uso#requisitos-funcionales) |
+| 2 | Caso de uso y ficha | [CU21 en Fichas de casos de uso](Fichas-de-casos-de-uso#cu21) |
+| 3 | Diagramas de análisis y diseño | [CU21 en Análisis y diseño](An%C3%A1lisis-y-dise%C3%B1o#cu21--modificar-los-datos-de-pacientes) |
+| 4 | Issue | [#25](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/25) |
+| 5 | Rama `feature/CU21` | [feature/CU21](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/tree/feature/CU21) |
+| 6 | Commits principales | [7d0399b](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/commit/7d0399b) modificación con registro compartido · [bb4552e](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/commit/bb4552e) usuario y fecha de cada cambio · [61d3049](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/commit/61d3049) API HTTP · [a653f79](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/commit/a653f79) pantalla JavaFX |
+| 7 | Pruebas JUnit, tabla de casos y resultados | [Plan de pruebas del CU21](CU21‐Plan‐de‐pruebas) · [docs/pruebas/CU21.md](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/blob/22eaf13/docs/pruebas/CU21.md) |
+| 8 | Pull request a `develop` (CI en verde y aprobación) | [PR #72](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/72), integrado el 30/11 |
+| 9 | Rama `release/x.y.z` y PR a `main` | [release/0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/tree/release/0.2.0) · [PR #83](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/83) · vuelta a `develop` con el [PR #84](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/84) |
+| 10 | Etiqueta y Release en GitHub | [v0.2.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v0.2.0) (04/12) |
+| 11 | Acta en la que se registra | [Acta 07/12](Acta-07-12): D-015 (se puede modificar también el DNI) y D-017 (publicación de la v0.2.0) |
 
-<Comentario breve: qué demuestra esta traza sobre nuestro proceso.>
+Esta traza muestra que el proceso deja rastro de principio a fin. El requisito se convierte en una ficha con criterios de aceptación y en diagramas, y se desarrolla en una rama propia ligada a su issue. Las pruebas se diseñan antes de integrar y el código entra en `develop` solo por PR con el CI en verde. Se publica con el procedimiento de release y la decisión de diseño que surgió por el camino (D-015) queda aprobada en acta.
 
 ---
 
