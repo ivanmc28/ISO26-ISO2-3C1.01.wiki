@@ -90,7 +90,7 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 - **Qué he aprendido / en qué he mejorado:** a coordinar a un equipo que trabaja sobre el mismo repositorio: repartir el trabajo, decidir el orden de los merges y resolver los conflictos entre ramas
 
 ### Álvaro García Alonso (Ingeniero de casos de uso)
-- **Nota individual que creo merecer:** 8.5 / 10
+- **Nota individual que creo merecer:** 9 / 10
 - **Justificación:** Como ingeniero de casos de uso, redacté las decisiones sobre los requisitos (D-003), elaboré los diagramas de casos de uso y mantuve la trazabilidad entre requisitos, casos de uso y decisiones. Implementé y probé los siete casos de uso que tenía asignados. Cada uno incluye su servidor HTTP, su pantalla JavaFX, sus pruebas JUnit y su plan de pruebas en la wiki.
 - **Qué he aprendido / en qué he mejorado:** a utilizar Git y GitHub en un proyecto en equipo: trabajar con ramas `feature/`, `bugfix/`, `release/` y `chore/`, abrir pull requests y revisarlos, resolver conflictos, etiquetar versiones y publicar releases
 
