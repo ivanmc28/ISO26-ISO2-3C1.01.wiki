@@ -46,10 +46,10 @@
 - **Wiki y actas:** Una página por acta con plantilla común y un índice. Las decisiones se registran en `DECISIONS.md` con su enlace al acta, y los planes y resultados de pruebas, en páginas de la wiki por caso de uso.
 
 ### 1.4. Maven
-- **Estructura multimódulo y POM padre:** <problemas con versiones, `<parent>`, dependencias internas>
-- **Versionado y releases (`-SNAPSHOT`, `release/x.y.z`, etiquetas):** <incidencias al cerrar v0.1.0, v0.2.0, v0.3.0…>
-- **Pruebas y cobertura (Surefire, JaCoCo, umbral del 75 %):** <dificultades>
-- **Generación del sitio (`site`, `site:stage`):** <incidencias>
+- **Estructura multimódulo y POM padre:** Un POM padre (`radiodiagnostico`) con un módulo por iteración (D-005) nos permitió compilar y probar todo con un solo `mvn verify`. Lo que más problemas dio fue mantener el `<parent><version>` igual en todos los módulos: cada vez que cambiaba el padre, alguna rama quedaba desalineada y fallaba el CI. También tuvimos que cuidar las dependencias internas para no crear ciclos; por ejemplo, `agendas` no puede depender de `it05` porque `it05` ya depende de `agendas`. Algunos CU se quedaron en `servidor` y `cliente` en lugar de crear un módulo nuevo (D-016 y D-018).
+- **Versionado y releases (`-SNAPSHOT`, `release/x.y.z`, etiquetas):** Las primeras releases (v0.1.0 y v0.2.0) las cerramos ajustando las versiones a mano. A partir del 07/12 aplicamos el procedimiento de la asignatura (D-022): `develop` en `-SNAPSHOT`, rama `release/` para publicar y rama `chore/` para avanzar a la siguiente versión. La incidencia más repetida fue que algunos módulos cambiaban de código sin subir su versión. Al final decidimos publicar la 1.0.0 en lugar de la 0.4.0 (D-039) y alinear las versiones de los módulos con ella (D-041).
+- **Pruebas y cobertura (Surefire, JaCoCo, umbral del 75 %):** Centralizamos Surefire y JaCoCo en el POM padre (D-008), con una regla de JaCoCo que exige un 75 % de cobertura de líneas por módulo. En la v1.0.0 pasan las 929 pruebas y todos los módulos superan el 75 %; el más bajo es `it06`, con un 81,1 %. La mayor dificultad fue probar las pantallas JavaFX sin pantalla real, en el CI.
+- **Generación del sitio (`site`, `site:stage`):** El sitio no se genera en el CI. Lo generamos en local con `mvn clean install site site:stage` y de ahí sacamos las capturas de Surefire y JaCoCo para la wiki.
 
 ---
 
