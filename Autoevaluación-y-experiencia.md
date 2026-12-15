@@ -86,8 +86,8 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 
 ### Iván Mozos Cabañas (Coordinador del equipo)
 - **Nota individual que creo merecer:** 9 / 10
-- **Justificación:** Como coordinador, creé el repositorio, propuse el reparto de los casos de uso (D-009), me encargué de las entregas y revisé y fusioné buena parte de los PR del equipo. Implementé y probé mis seis casos de uso (CU11, CU12, CU13, CU30, CU31 y CU32), cada uno con su servidor HTTP, su pantalla JavaFX, sus pruebas JUnit y su plan de pruebas en la wiki.
-- **Qué he aprendido / en qué he mejorado:** a coordinar a un equipo que trabaja sobre el mismo repositorio: repartir el trabajo, decidir el orden de los merges y resolver los conflictos entre ramas
+- **Justificación:** Como coordinador, creé el repositorio y protegí `main` y `develop` para que todo entrara por PR con revisión. Propuse el reparto de los casos de uso (D-009), me encargué de las entregas y, en la recta final, revisé y fusioné buena parte de los PR del equipo y fui avisando de lo que le faltaba a cada uno. Implementé y probé mis seis casos de uso (CU11, CU12, CU13, CU30, CU31 y CU32), cada uno con su servidor HTTP, su pantalla JavaFX, sus pruebas JUnit y su plan de pruebas en la wiki. Lo que haría mejor: al principio tardé en revisar los PR de los compañeros y dejé las pantallas para el final.
+- **Qué he aprendido / en qué he mejorado:** a coordinar a un equipo que trabaja sobre el mismo repositorio: repartir el trabajo, decidir el orden de los merges y resolver los conflictos entre ramas. También a organizar un proyecto Maven multimódulo con sus versiones y releases, y a probar pantallas JavaFX para que pasen en el CI
 
 ### Álvaro García Alonso (Ingeniero de casos de uso)
 - **Nota individual que creo merecer:** 9 / 10
