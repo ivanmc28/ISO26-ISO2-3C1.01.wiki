@@ -45,3 +45,206 @@
 | CU41 · Generar estadísticas globales y reportes de uso | [#55](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/issues/55) | |
 
 Verificación integral de CU28, CU08 y CU10 en un checkout local de integración con Java 21 y `mvn -B clean verify`. Se ejecutaron 785 pruebas sin fallos, errores ni omisiones. Los módulos superaron el mínimo de JaCoCo del 75 % de líneas.
+
+## Resultados de la v1.0.0 · 15/12/2026
+
+**Versión:** [v1.0.0](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/releases/tag/v1.0.0) · PR [#135](https://github.com/ivanmc28/ISO26-ISO2-3C1.01/pull/135) · commit `2b7e8af`
+**Entorno:** Java 21 · `mvn -B clean verify` desde la raíz.
+
+| Módulo | Versión | Pruebas | Fallos | Errores | Omitidas | Instrucciones | Ramas | Líneas |
+|---|---|---|---|---|---|---|---|---|
+| `integracion` | 1.0.0 | 29 | 0 | 0 | 0 | 100,0 % | 100,0 % | 100,0 % |
+| `servidor` | 1.2.0 | 165 | 0 | 0 | 0 | 93,7 % | 79,8 % | 93,0 % |
+| `cliente` | 1.4.0 | 135 | 0 | 0 | 0 | 95,3 % | 85,3 % | 93,0 % |
+| `agendas` | 1.0.0 | 69 | 0 | 0 | 0 | 92,3 % | 89,8 % | 91,9 % |
+| `it03` | 1.0.0 | 24 | 0 | 0 | 0 | 89,7 % | 81,1 % | 87,1 % |
+| `it05` | 1.0.0 | 61 | 0 | 0 | 0 | 89,7 % | 79,1 % | 89,8 % |
+| `it06` | 1.0.0 | 20 | 0 | 0 | 0 | 81,5 % | 80,6 % | 81,1 % |
+| `it07` | 1.0.0 | 120 | 0 | 0 | 0 | 88,8 % | 89,8 % | 89,6 % |
+| `it09` | 1.0.0 | 32 | 0 | 0 | 0 | 92,4 % | 77,1 % | 93,2 % |
+| `it10` | 1.0.0 | 160 | 0 | 0 | 0 | 91,2 % | 93,6 % | 93,0 % |
+| `it11` | 1.0.0 | 10 | 0 | 0 | 0 | 78,1 % | 93,8 % | 82,2 % |
+| `it12` | 1.0.0 | 90 | 0 | 0 | 0 | 96,2 % | 93,9 % | 95,1 % |
+| `it13` | 1.0.0 | 14 | 0 | 0 | 0 | 88,3 % | 87,5 % | 90,7 % |
+| **Total** | | **929** | **0** | **0** | **0** | | | |
+
+Todos los módulos superan el mínimo del proyecto, un 75 % de cobertura de líneas (regla `BUNDLE`, `LINE`, `COVEREDRATIO`). El valor más bajo es el de `it06`, con un 81,1 %. No hay fallos abiertos asociados a esta versión.
+
+
+### Capturas de la v1.0.0
+
+Informes generados con `mvn clean verify site site:stage` sobre la etiqueta `v1.0.0` (commit `2b7e8af`). Despliega cada módulo para ver su informe de Surefire y de JaCoCo.
+
+<details>
+<summary><b>integracion 1.0.0</b> · 29 pruebas · 100,0 % de líneas</summary>
+
+**integracion · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="integracion-surefire" src="https://github.com/user-attachments/assets/5a05c7c4-4e7d-48b9-9e93-bb6c92ac9006" />
+
+**integracion · JaCoCo (cobertura)**
+
+<img width="1280" height="344" alt="integracion-jacoco" src="https://github.com/user-attachments/assets/4f4eeeb6-df5a-4868-9d14-2c2afda1d7e3" />
+
+
+</details>
+
+<details>
+<summary><b>servidor 1.2.0</b> · 165 pruebas · 93,0 % de líneas</summary>
+
+**servidor · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="servidor-surefire" src="https://github.com/user-attachments/assets/9eb63210-8d00-4699-8239-50d2e4610f21" />
+
+
+**servidor · JaCoCo (cobertura)**
+
+<img width="1280" height="392" alt="servidor-jacoco" src="https://github.com/user-attachments/assets/7546be61-6576-478e-a46f-deb1e0ec6284" />
+
+
+</details>
+
+<details>
+<summary><b>cliente 1.4.0</b> · 135 pruebas · 93,0 % de líneas</summary>
+
+**cliente · Surefire (resumen de pruebas)**
+<img width="1280" height="720" alt="cliente-surefire" src="https://github.com/user-attachments/assets/114d3385-45b5-4894-a5e1-1a92c0efa7c7" />
+
+
+**cliente · JaCoCo (cobertura)**
+
+<img width="1280" height="512" alt="cliente-jacoco" src="https://github.com/user-attachments/assets/251f3bd1-8d9a-4c34-8a6f-5776ba1599c7" />
+
+
+</details>
+
+<details>
+<summary><b>agendas 1.0.0</b> · 69 pruebas · 91,9 % de líneas</summary>
+
+**agendas · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="agendas-surefire" src="https://github.com/user-attachments/assets/0c53b85e-adf7-428f-98c6-b946113654e1" />
+
+
+**agendas · JaCoCo (cobertura)**
+
+<img width="1280" height="344" alt="agendas-jacoco" src="https://github.com/user-attachments/assets/b45eac4f-69e0-4499-8f07-6634a7c4a5ab" />
+
+
+</details>
+
+<details>
+<summary><b>it03 1.0.0</b> · Auditoría · 24 pruebas · 87,1 % de líneas</summary>
+
+**it03 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it03-surefire" src="https://github.com/user-attachments/assets/0cddd525-596a-475f-837e-0f60a2483b73" />
+
+**it03 · JaCoCo (cobertura)**
+<img width="1280" height="272" alt="it03-jacoco" src="https://github.com/user-attachments/assets/2a884e88-86da-48e2-b5b1-e9296a7daf5e" />
+
+
+</details>
+
+<details>
+<summary><b>it05 1.0.0</b> · Gestión de citas · 61 pruebas · 89,8 % de líneas</summary>
+
+**it05 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it05-surefire" src="https://github.com/user-attachments/assets/c7ebcd4a-8ca9-42f5-a2aa-08d1328e2bbb" />
+
+**it05 · JaCoCo (cobertura)**
+
+<img width="1280" height="272" alt="it05-jacoco" src="https://github.com/user-attachments/assets/993377eb-0ba4-4b25-88ec-9995d2249209" />
+
+</details>
+
+<details>
+<summary><b>it06 1.0.0</b> · Citas del paciente · 20 pruebas · 81,1 % de líneas</summary>
+
+**it06 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it06-surefire" src="https://github.com/user-attachments/assets/21bde18e-54e8-4724-a333-5262929b7d1a" />
+
+**it06 · JaCoCo (cobertura)**
+
+<img width="1280" height="272" alt="it06-jacoco" src="https://github.com/user-attachments/assets/3b2bb9b0-b173-47ec-ac7f-292d9915ff53" />
+
+</details>
+
+<details>
+<summary><b>it07 1.0.0</b> · Solicitudes médicas · 120 pruebas · 89,6 % de líneas</summary>
+
+**it07 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it07-surefire" src="https://github.com/user-attachments/assets/ac1ee001-f712-422c-98f7-053887c14a9d" />
+
+**it07 · JaCoCo (cobertura)**
+
+<img width="1280" height="272" alt="it07-jacoco" src="https://github.com/user-attachments/assets/271662b4-be0a-4bb7-9e55-953e588d4df0" />
+
+</details>
+
+<details>
+<summary><b>it09 1.0.0</b> · Notificaciones · 32 pruebas · 93,2 % de líneas</summary>
+
+**it09 · Surefire (resumen de pruebas)**
+<img width="1280" height="720" alt="it09-surefire" src="https://github.com/user-attachments/assets/eff6c9fe-e9b2-44f0-a44f-b4618ceadea1" />
+
+
+**it09 · JaCoCo (cobertura)**
+
+<img width="1280" height="296" alt="it09-jacoco" src="https://github.com/user-attachments/assets/5efa8bf0-3d26-41b9-ab0b-db62fdf3e356" />
+
+</details>
+
+<details>
+<summary><b>it10 1.0.0</b> · Realización e informes clínicos · 160 pruebas · 93,0 % de líneas</summary>
+
+**it10 · Surefire (resumen de pruebas)**
+<img width="1280" height="720" alt="it10-surefire" src="https://github.com/user-attachments/assets/88934225-ae7b-4354-9c72-d67cd816b6f6" />
+
+**it10 · JaCoCo (cobertura)**
+
+<img width="1280" height="344" alt="it10-jacoco" src="https://github.com/user-attachments/assets/e2d29072-c7be-4813-b630-b6cc914946f0" />
+
+</details>
+
+<details>
+<summary><b>it11 1.0.0</b> · Seguimiento del paciente · 10 pruebas · 82,2 % de líneas</summary>
+
+**it11 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it11-surefire" src="https://github.com/user-attachments/assets/2d019af5-2c29-40db-a278-e2f56d9d3bbc" />
+
+**it11 · JaCoCo (cobertura)**
+
+<img width="1280" height="320" alt="it11-jacoco" src="https://github.com/user-attachments/assets/c5157f3b-654e-4c9a-a298-d0f7fba39215" />
+
+</details>
+
+<details>
+<summary><b>it12 1.0.0</b> · Informes de gestión · 90 pruebas · 95,1 % de líneas</summary>
+
+**it12 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it12-surefire" src="https://github.com/user-attachments/assets/c6abfcb0-cd32-4e1d-b94f-b2fed5c6cdc3" />
+
+**it12 · JaCoCo (cobertura)**
+
+<img width="1280" height="272" alt="it12-jacoco" src="https://github.com/user-attachments/assets/4f8871d7-38e9-4cb2-b797-d091ef8c0bb5" />
+
+</details>
+
+<details>
+<summary><b>it13 1.0.0</b> · Estadísticas · 14 pruebas · 90,7 % de líneas</summary>
+
+**it13 · Surefire (resumen de pruebas)**
+
+<img width="1280" height="720" alt="it13-surefire" src="https://github.com/user-attachments/assets/0a86b2a2-2135-4546-9ff9-eca3a0e9705e" />
+
+**it13 · JaCoCo (cobertura)**
+
+<img width="1280" height="272" alt="it13-jacoco" src="https://github.com/user-attachments/assets/f29c1833-3c30-49bd-a930-dc2df8bf4d30" />
+
+</details>
