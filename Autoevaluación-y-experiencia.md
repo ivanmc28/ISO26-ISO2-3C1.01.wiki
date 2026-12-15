@@ -87,9 +87,9 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 ## 3. Autoevaluación personal
 
 ### Iván Mozos Cabañas (Coordinador del equipo)
-- **Nota individual que creo merecer:** <X / 10>
-- **Justificación:** <aportaciones: casos de uso, PR, coordinación…>
-- **Qué he aprendido / en qué he mejorado:** <…>
+- **Nota individual que creo merecer:** 8.5 / 10
+- **Justificación:** Desarrollé mis seis casos de uso (CU11, CU12, CU13, CU30, CU31 y CU32), cada uno en su rama `feature/` desde `develop`. Todos tienen lógica, pruebas JUnit, servidor HTTP, pantalla JavaFX, diagramas y plan y resultados de pruebas en la wiki. CU11 y CU30 salieron en la v0.1.0, y CU12 y CU13 en la v0.3.0. Propuse el reparto de los casos de uso (D-009) y redacté D-024, D-025, D-032 y D-033. Como coordinador organicé el reparto del trabajo y las actas, entregué el trabajo teórico 1 y, en la recta final, revisé y fusioné buena parte de los PR del equipo. Como punto débil, dejé las pantallas JavaFX y los diagramas para el final, y durante las primeras iteraciones no revisé los PR de los compañeros con la regularidad que debía.
+- **Qué he aprendido / en qué he mejorado:** a trabajar con Git Flow en equipo (ramas `feature/`, `bugfix/`, `release/` y `hotfix/`, PR con revisión obligatoria y resolución de conflictos con `develop`), a organizar un proyecto Maven multimódulo con dependencias entre módulos y versiones `-SNAPSHOT`, y a diseñar las pruebas pensando en la cobertura de JaCoCo, incluidas las de interfaces JavaFX sin pantalla. También he aprendido que avisar pronto de las dependencias entre cambios y dejar escrita cada decisión ahorra muchos conflictos después.
 
 ### Álvaro García Alonso (Ingeniero de casos de uso)
 - **Nota individual que creo merecer:** 8.5 / 10
