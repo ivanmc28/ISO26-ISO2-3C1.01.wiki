@@ -53,14 +53,12 @@
 
 ---
 
-## 2. Autoevaluación del grupo
-
-**Nota que creemos que vamos a obtener:** <X / 10>
+**Nota que creemos que vamos a obtener:** 8,5 / 10
 
 ### 2.1. Justificación
-- **Puntos fuertes:** <…>
-- **Puntos débiles:** <…>
-- **Grado de cumplimiento de lo planificado:** <casos de uso completados / planificados, iteraciones cerradas>
+- **Puntos fuertes:** Entregamos los 41 casos de uso en la v1.0.0. Pasan las 929 pruebas sin fallos y todos los módulos superan el 75 % de cobertura de líneas; el más bajo es `it06`, con un 81,1 %. Hemos seguido Git Flow con PR revisados y CI, y publicado cuatro releases con el procedimiento de la asignatura. Cada decisión está registrada en `DECISIONS.md` con su contexto y su motivo. La wiki incluye planes de pruebas por caso de uso, una guía de despliegue y un manual de usuario.
+- **Puntos débiles:** Tuvimos que replanificar dos veces y varias iteraciones se cerraron con retraso. Faltan diagramas de análisis y diseño de algunos casos de uso. Hay decisiones de la fase final que no llegaron a aprobarse en acta. Diez casos de uso tienen servicio pero no pantalla, y los datos se guardan en memoria, sin persistencia.
+- **Grado de cumplimiento de lo planificado:** 41 de 41 casos de uso completados e integrados (100 %). Las 15 iteraciones están cerradas y el producto se entregó el 15/12, en la fecha prevista. La v0.1.0 se adelantó al 30/11 y, después, se publicaron la v0.2.0, la v0.3.0 y la v1.0.0.
 
 ### 2.2. Traza de un requisito funcional (de requisito a release)
 
