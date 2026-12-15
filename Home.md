@@ -83,6 +83,6 @@ Repositorios del segundo trabajo teórico y de las prácticas de testing del gru
 | --- | --- | --- |
 | 1. Aparcamiento | [ISO2-2026-Grupo3C1.01-Testing-P1](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1) | [Abrir documento](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P1/blob/develop/docs/ISO2-2026-Grupo3C1.01-Testing-P1.pdf) |
 | 2. Becas | [ISO2-2026-Grupo3C1.01-Testing-P2](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P2) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alvaro_garcia68_alu_uclm_es/IQAFVBTPub3vQqDHuTv0tKCnAZqKtTcb5KDrYwc5c5_kqWo?e=xUMJ7n) |
-| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) | [Abrir documento](https://github.com/user-attachments/files/36394860/ISO2-2026-Grupo3C1.01-Testing-P3.pdf) |
+| 3. Riego | [ISO2-2026-Grupo3C1.01-Testing-P3](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3) | [Abrir documento](https://github.com/alvarogarciaalo/ISO2-2026-Grupo3C1.01-Testing-P3/blob/develop/docs/ISO2-2026-Grupo3C1.01-Testing-P3.pdf) |
 
 
