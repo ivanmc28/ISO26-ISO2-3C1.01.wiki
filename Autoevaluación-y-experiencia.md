@@ -29,12 +29,12 @@
 
 ### 1.2. Errores que cambiaron la planificación
 
-#### <Título del problema>
-- **Cuándo:** <fecha / iteración>
-- **Qué ocurrió:** <descripción>
-- **Cómo nos afectó:** <retrasos, casos de uso movidos de iteración, etc.>
-- **Cómo lo resolvimos:** <solución>
-- **Qué haríamos distinto:** <lección aprendida>
+#### Planificación inicial poco realista
+- **Cuándo:** It. 0. Lo detectamos el 09/11 y volvimos a ajustar la planificación el 30/11, durante la It. 4.
+- **Qué ocurrió:** La planificación inicial reservaba un solo día a cada iteración, del 01/11 al 14/11, y las hacía una detrás de otra. Ese reparto no tenía en cuenta el tiempo real que podíamos dedicar ni las dependencias entre casos de uso. Al llegar al 09/11 no se había cumplido ninguna fecha.
+- **Cómo nos afectó:** Tuvimos que rehacer la planificación. Las iteraciones 1 a 13 pasaron a ir del 16/11 al 11/12 (D-006). Aun así, el 30/11 seguíamos con retraso y tuvimos que replanificar otra vez.
+- **Cómo lo resolvimos:** En la segunda replanificación (D-013) permitimos que las iteraciones se solaparan cuando sus dependencias lo permitían. También adelantamos la primera release (v0.1.0) a un hito intermedio, para tener antes una versión publicada. Con esto se cerró Construcción y la entrega se mantuvo el 15/12.
+- **Qué haríamos distinto:** Estimaríamos el esfuerzo de cada caso de uso por separado, teniendo en cuenta las dependencias entre iteraciones, y planificaríamos desde el principio el trabajo en paralelo. También revisaríamos la planificación en cada reunión, en lugar de esperar a ir muy retrasados.
 
 <!-- Repetir por cada problema importante -->
 
