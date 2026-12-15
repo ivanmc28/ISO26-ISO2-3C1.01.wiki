@@ -132,9 +132,9 @@ Esta traza muestra que el proceso deja rastro de principio a fin. El requisito s
 
 ## 5. Consejos para los alumnos del próximo curso
 
-1. <Consejo sobre planificación / iteraciones>
-2. <Consejo sobre GitHub: ramas, PR, revisiones>
-3. <Consejo sobre Maven: versiones, POM padre, releases>
-4. <Consejo sobre pruebas y cobertura>
-5. <Consejo sobre organización del equipo y actas>
-6. <…>
+1. **Planificad con margen y en paralelo.** No pongáis una iteración por día. Estimad cada caso de uso, mirad qué depende de qué y dejad que se solapen las iteraciones independientes desde el principio. Revisad la planificación en cada reunión.
+2. **Usad ramas pequeñas y PR cortos.** Una rama `feature/` por caso de uso, siempre desde `develop` actualizado. Integrad pronto y a menudo: cuanto más vive una rama, más conflictos tendréis. Pedid revisión de alguien distinto del autor.
+3. **Cuidad las versiones de Maven desde el primer día.** Tened `develop` siempre en `-SNAPSHOT` y alinead el `<parent>` de todos los módulos cada vez que cambie. Subid la versión del módulo en el mismo PR que cambia su código y seguid el procedimiento de cierre de release.
+4. **Diseñad las pruebas antes de programar.** Preparad la tabla de casos con clases de equivalencia, valores límite y conjetura de errores, y después escribid el JUnit. El 75 % de cobertura es el mínimo, no el objetivo: lo importante es que las aserciones detecten fallos.
+5. **Escribid el acta el mismo día.** Que cada decisión tenga su entrada en `DECISIONS.md` con el acta que la aprueba, y que cada compromiso tenga responsable, fecha e issue. Completarlo después cuesta mucho más.
+6. **Usad la IA, pero revisad lo que genera.** Ahorra mucho tiempo de código y pruebas, pero hay que darle diagramas e instrucciones claras y revisar siempre el resultado antes de integrarlo.
